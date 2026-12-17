@@ -1,0 +1,206 @@
+{
+  "keyword": "generator price",
+  "timeframe": "today 12-m",
+  "top_regions": [
+    {
+      "region": "American Samoa",
+      "code": "AS",
+      "interest": 100
+    },
+    {
+      "region": "Nigeria",
+      "code": "NG",
+      "interest": 44
+    },
+    {
+      "region": "Guam",
+      "code": "GU",
+      "interest": 23
+    },
+    {
+      "region": "Aruba",
+      "code": "AW",
+      "interest": 22
+    },
+    {
+      "region": "South Korea",
+      "code": "KR",
+      "interest": 20
+    },
+    {
+      "region": "Singapore",
+      "code": "SG",
+      "interest": 18
+    },
+    {
+      "region": "St. Helena, Ascension & Tristan da Cunha",
+      "code": "SH",
+      "interest": 17
+    },
+    {
+      "region": "Curaçao",
+      "code": "CW",
+      "interest": 16
+    },
+    {
+      "region": "Sri Lanka",
+      "code": "LK",
+      "interest": 16
+    },
+    {
+      "region": "Netherlands",
+      "code": "NL",
+      "interest": 14
+    },
+    {
+      "region": "Pakistan",
+      "code": "PK",
+      "interest": 14
+    },
+    {
+      "region": "Guyana",
+      "code": "GY",
+      "interest": 13
+    },
+    {
+      "region": "Zimbabwe",
+      "code": "ZW",
+      "interest": 13
+    },
+    {
+      "region": "Bahamas",
+      "code": "BS",
+      "interest": 12
+    },
+    {
+      "region": "Ghana",
+      "code": "GH",
+      "interest": 12
+    },
+    {
+      "region": "India",
+      "code": "IN",
+      "interest": 12
+    },
+    {
+      "region": "South Sudan",
+      "code": "SS",
+      "interest": 11
+    },
+    {
+      "region": "Sierra Leone",
+      "code": "SL",
+      "interest": 11
+    },
+    {
+      "region": "Ethiopia",
+      "code": "ET",
+      "interest": 11
+    },
+    {
+      "region": "Kenya",
+      "code": "KE",
+      "interest": 11
+    },
+    {
+      "region": "Isle of Man",
+      "code": "IM",
+      "interest": 11
+    },
+    {
+      "region": "United Arab Emirates",
+      "code": "AE",
+      "interest": 10
+    },
+    {
+      "region": "Nepal",
+      "code": "NP",
+      "interest": 10
+    },
+    {
+      "region": "Kosovo",
+      "code": "XK",
+      "interest": 10
+    },
+    {
+      "region": "Bangladesh",
+      "code": "BD",
+      "interest": 10
+    },
+    {
+      "region": "South Africa",
+      "code": "ZA",
+      "interest": 10
+    },
+    {
+      "region": "Qatar",
+      "code": "QA",
+      "interest": 9
+    },
+    {
+      "region": "Lebanon",
+      "code": "LB",
+      "interest": 9
+    },
+    {
+      "region": "Lithuania",
+      "code": "LT",
+      "interest": 9
+    },
+    {
+      "region": "United Kingdom",
+      "code": "GB",
+      "interest": 9
+    },
+    {
+      "region": "United States",
+      "code": "US",
+      "interest": 9
+    },
+    {
+      "region": "Maldives",
+      "code": "MV",
+      "interest": 8
+    },
+    {
+      "region": "Malta",
+      "code": "MT",
+      "interest": 8
+    },
+    {
+      "region": "Fiji",
+      "code": "FJ",
+      "interest": 8
+    },
+    {
+      "region": "Mongolia",
+      "code": "MN",
+      "interest": 8
+    },
+    {
+      "region": "Latvia",
+      "code": "LV",
+      "interest": 8
+    },
+    {
+      "region": "Kuwait",
+      "code": "KW",
+      "interest": 8
+    },
+    {
+      "region": "Uganda",
+      "code": "UG",
+      "interest": 8
+    },
+    {
+      "region": "Andorra",
+      "code": "AD",
+      "interest": 8
+    },
+    {
+      "region": "Liberia",
+      "code": "LR",
+      "interest": 8
+    }
+  ]
+}
