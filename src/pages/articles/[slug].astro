@@ -1,0 +1,140 @@
+---
+import { type CollectionEntry, getCollection, render } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import InquiryForm from '../../components/InquiryForm.astro';
+import { SITE } from '../../site.config';
+
+export async function getStaticPaths() {
+  const posts = await getCollection('articles', ({ data }) => !data.draft);
+  return posts.map((post) => ({
+    params: { slug: post.id },
+    props: { post },
+  }));
+}
+
+type Props = { post: CollectionEntry<'articles'> };
+const { post } = Astro.props;
+const { Content } = await render(post);
+const { data } = post;
+
+const related = (await getCollection('articles', ({ data, id }) => !data.draft && id !== post.id))
+  .filter((p) => p.data.category === data.category)
+  .slice(0, 4);
+
+const canonical = new URL(Astro.url.pathname, SITE.url).href;
+
+// Build a typed answer block from every H2 + its following paragraph, so AI
+// engines can lift a clean definition sentence without navigating the whole page.
+const faqMatches = [...post.body!.matchAll(/^### (.+)$/gm)];
+const faqs = faqMatches.map((m, i) => {
+  const start = (m.index ?? 0) + m[0].length;
+  const rest = post.body!.slice(start, faqMatches[i + 1]?.index ?? post.body!.length);
+  const answer = rest
+    .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
+    .replace(/[*_`>]/g, '')
+    .trim()
+    .split(/\n\s*\n/)[0]
+    .replace(/\s+/g, ' ');
+  return { question: m[1].trim(), answer };
+}).filter((f) => f.answer.length > 0);
+
+const articleSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'TechArticle',
+  headline: data.seoTitle ?? data.title,
+  description: data.description,
+  datePublished: data.publishDate.toISOString(),
+  dateModified: (data.updatedDate ?? data.publishDate).toISOString(),
+  author: {
+    '@type': 'Organization',
+    name: data.author,
+    url: SITE.url,
+    description: data.authorBio,
+  },
+  publisher: { '@type': 'Organization', name: SITE.brand, url: SITE.url },
+  mainEntityOfPage: canonical,
+  image: data.heroImage ? new URL(data.heroImage, SITE.url).href : undefined,
+  about: data.standardReference ? { '@type': 'Thing', name: data.standardReference } : undefined,
+  citation: data.standardUrl ? [{ '@type': 'CreativeWork', name: data.standardReference, url: data.standardUrl }] : undefined,
+};
+
+const faqSchema = faqs.length > 0
+  ? {
+      '@context': 'https://schema.org',
+      '@type': 'FAQPage',
+      mainEntity: faqs.map((f) => ({
+        '@type': 'Question',
+        name: f.question,
+        acceptedAnswer: { '@type': 'Answer', text: f.answer },
+      })),
+    }
+  : undefined;
+
+const jsonLd = [articleSchema, ...(faqSchema ? [faqSchema] : [])];
+---
+
+<BaseLayout
+  title={data.seoTitle ?? data.title}
+  description={data.description}
+  ogImage={data.heroImage}
+  article={true}
+  jsonLd={jsonLd}
+>
+  <article class="wrap" style="padding-top:44px">
+    <div class="post-meta" style="margin-bottom:10px">
+      <span class="tag">{data.category}</span>
+      <span>Updated {data.updatedDate?.toISOString().slice(0, 10) ?? data.publishDate.toISOString().slice(0, 10)}</span>
+      <span> · By {data.author}</span>
+    </div>
+    <h1 style="font-size:clamp(1.8rem,4.5vw,2.6rem);line-height:1.18;letter-spacing:-0.03em;margin:0 0 20px">
+      {data.title}
+    </h1>
+
+    {data.standardReference && (
+      <p style="font-size:.82rem;color:var(--ink-soft);margin:0 0 14px">
+        Referenced standard:
+        {data.standardUrl
+          ? <a href={data.standardUrl} target="_blank" rel="noopener noreferrer">{data.standardReference}</a>
+          : <span>{data.standardReference}</span>}
+      </p>
+    )}
+
+    {data.heroImage && (
+      <img src={data.heroImage} alt={data.heroAlt ?? data.title} style="width:100%;border-radius:var(--radius)" />
+    )}
+
+    <div class="prose" style="margin-top:28px">
+      <Content />
+    </div>
+
+    {(data.authorBio || data.standardReference) && (
+      <aside class="author-box" style="margin-top:40px;padding:18px 20px;background:var(--bg-soft);border:1px solid var(--line);border-radius:var(--radius)">
+        <p style="font-size:.75rem;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-soft);margin:0 0 6px">Reviewed by</p>
+        <p style="font-size:.95rem;font-weight:500;margin:0 0 6px">{data.author}</p>
+        {data.authorBio && <p style="font-size:.85rem;color:var(--ink-soft);margin:0;line-height:1.6">{data.authorBio}</p>}
+        {data.standardReference && (
+          <p style="font-size:.85rem;color:var(--ink-soft);margin:8px 0 0;line-height:1.6">
+            Ratings per {data.standardUrl
+              ? <a href={data.standardUrl} target="_blank" rel="noopener noreferrer">{data.standardReference}</a>
+              : data.standardReference}. Confirm final ratings with the manufacturer's documentation for the exact unit.
+          </p>
+        )}
+      </aside>
+    )}
+
+    {related.length > 0 && (
+      <section style="margin-top:56px;border-top:1px solid var(--line);padding-top:24px">
+        <h2 style="font-size:1.25rem">Related guides</h2>
+        <ul class="post-list">
+          {related.map((p) => <li><a href={`/articles/${p.id}/`}>{p.data.title}</a></li>)}
+        </ul>
+      </section>
+    )}
+
+    <section style="margin-top:48px;background:var(--bg-soft);border:1px solid var(--line);border-radius:var(--radius);padding:26px">
+      <h2 style="font-size:1.3rem;margin-top:0">Discuss your specification</h2>
+      <p style="color:var(--ink-soft)">Tell us the load profile and duty. We will reply with a rating range and configuration notes.</p>
+      <InquiryForm subject={`Inquiry from guide: ${data.title}`} compact={true} />
+    </section>
+  </article>
+</BaseLayout>
