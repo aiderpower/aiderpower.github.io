@@ -5,6 +5,13 @@
 export const SITE = {
   // 与 astro.config.mjs 的 site 保持一致
   url: 'https://aiderpower.github.io',
+  // Shared organization entity id across both sites (voltgenax.com + this one).
+  // Anchored on the authoritative main site so both properties resolve to ONE
+  // entity for Google E-E-A-T / AI citation. Keep this value stable forever —
+  // an @id is an identifier, not a URL that should follow this site's domain.
+  orgId: 'https://voltgenax.com/#organization',
+  // Cross-site identity link: points to the product/main site of the same entity.
+  orgSameAs: 'https://voltgenax.com/',
   brand: 'Aider Power',
   // 对外身份口径：Kangwo Holding 厦门直属营运中心。禁止写成 equipment co., ltd. / agency
   identity: 'Xiamen operations center of Kangwo Holding',
