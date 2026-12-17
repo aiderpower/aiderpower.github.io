@@ -1,0 +1,334 @@
+{
+  "keywords": [
+    "automatic transfer switch",
+    "wet stacking",
+    "load bank test"
+  ],
+  "timeframe": "today 12-m",
+  "geo": "global",
+  "avg": {
+    "automatic transfer switch": 59.3,
+    "wet stacking": 8.2,
+    "load bank test": 15.2
+  },
+  "series": [
+    {
+      "date": "2025-12-14",
+      "automatic transfer switch": 56,
+      "wet stacking": 4,
+      "load bank test": 21
+    },
+    {
+      "date": "2025-12-21",
+      "automatic transfer switch": 41,
+      "wet stacking": 3,
+      "load bank test": 8
+    },
+    {
+      "date": "2025-12-28",
+      "automatic transfer switch": 35,
+      "wet stacking": 0,
+      "load bank test": 11
+    },
+    {
+      "date": "2026-01-04",
+      "automatic transfer switch": 41,
+      "wet stacking": 4,
+      "load bank test": 10
+    },
+    {
+      "date": "2026-01-11",
+      "automatic transfer switch": 41,
+      "wet stacking": 2,
+      "load bank test": 14
+    },
+    {
+      "date": "2026-01-18",
+      "automatic transfer switch": 64,
+      "wet stacking": 4,
+      "load bank test": 20
+    },
+    {
+      "date": "2026-01-25",
+      "automatic transfer switch": 69,
+      "wet stacking": 5,
+      "load bank test": 17
+    },
+    {
+      "date": "2026-02-01",
+      "automatic transfer switch": 55,
+      "wet stacking": 5,
+      "load bank test": 17
+    },
+    {
+      "date": "2026-02-08",
+      "automatic transfer switch": 59,
+      "wet stacking": 3,
+      "load bank test": 14
+    },
+    {
+      "date": "2026-02-15",
+      "automatic transfer switch": 58,
+      "wet stacking": 7,
+      "load bank test": 15
+    },
+    {
+      "date": "2026-02-22",
+      "automatic transfer switch": 54,
+      "wet stacking": 7,
+      "load bank test": 22
+    },
+    {
+      "date": "2026-03-01",
+      "automatic transfer switch": 48,
+      "wet stacking": 5,
+      "load bank test": 34
+    },
+    {
+      "date": "2026-03-08",
+      "automatic transfer switch": 59,
+      "wet stacking": 5,
+      "load bank test": 20
+    },
+    {
+      "date": "2026-03-15",
+      "automatic transfer switch": 60,
+      "wet stacking": 6,
+      "load bank test": 21
+    },
+    {
+      "date": "2026-03-22",
+      "automatic transfer switch": 64,
+      "wet stacking": 10,
+      "load bank test": 34
+    },
+    {
+      "date": "2026-03-29",
+      "automatic transfer switch": 94,
+      "wet stacking": 22,
+      "load bank test": 41
+    },
+    {
+      "date": "2026-04-05",
+      "automatic transfer switch": 85,
+      "wet stacking": 21,
+      "load bank test": 25
+    },
+    {
+      "date": "2026-04-12",
+      "automatic transfer switch": 89,
+      "wet stacking": 22,
+      "load bank test": 19
+    },
+    {
+      "date": "2026-04-19",
+      "automatic transfer switch": 70,
+      "wet stacking": 20,
+      "load bank test": 23
+    },
+    {
+      "date": "2026-04-26",
+      "automatic transfer switch": 67,
+      "wet stacking": 18,
+      "load bank test": 23
+    },
+    {
+      "date": "2026-05-03",
+      "automatic transfer switch": 67,
+      "wet stacking": 17,
+      "load bank test": 22
+    },
+    {
+      "date": "2026-05-10",
+      "automatic transfer switch": 87,
+      "wet stacking": 21,
+      "load bank test": 26
+    },
+    {
+      "date": "2026-05-17",
+      "automatic transfer switch": 100,
+      "wet stacking": 23,
+      "load bank test": 27
+    },
+    {
+      "date": "2026-05-24",
+      "automatic transfer switch": 68,
+      "wet stacking": 16,
+      "load bank test": 26
+    },
+    {
+      "date": "2026-05-31",
+      "automatic transfer switch": 89,
+      "wet stacking": 15,
+      "load bank test": 31
+    },
+    {
+      "date": "2026-06-07",
+      "automatic transfer switch": 79,
+      "wet stacking": 12,
+      "load bank test": 21
+    },
+    {
+      "date": "2026-06-14",
+      "automatic transfer switch": 86,
+      "wet stacking": 12,
+      "load bank test": 26
+    },
+    {
+      "date": "2026-06-21",
+      "automatic transfer switch": 80,
+      "wet stacking": 12,
+      "load bank test": 20
+    },
+    {
+      "date": "2026-06-28",
+      "automatic transfer switch": 59,
+      "wet stacking": 7,
+      "load bank test": 21
+    },
+    {
+      "date": "2026-07-05",
+      "automatic transfer switch": 57,
+      "wet stacking": 5,
+      "load bank test": 17
+    },
+    {
+      "date": "2026-07-12",
+      "automatic transfer switch": 46,
+      "wet stacking": 4,
+      "load bank test": 11
+    },
+    {
+      "date": "2026-07-19",
+      "automatic transfer switch": 61,
+      "wet stacking": 5,
+      "load bank test": 13
+    },
+    {
+      "date": "2026-07-26",
+      "automatic transfer switch": 48,
+      "wet stacking": 6,
+      "load bank test": 11
+    },
+    {
+      "date": "2026-08-02",
+      "automatic transfer switch": 49,
+      "wet stacking": 5,
+      "load bank test": 11
+    },
+    {
+      "date": "2026-08-09",
+      "automatic transfer switch": 60,
+      "wet stacking": 5,
+      "load bank test": 10
+    },
+    {
+      "date": "2026-08-16",
+      "automatic transfer switch": 66,
+      "wet stacking": 6,
+      "load bank test": 10
+    },
+    {
+      "date": "2026-08-23",
+      "automatic transfer switch": 64,
+      "wet stacking": 7,
+      "load bank test": 10
+    },
+    {
+      "date": "2026-08-30",
+      "automatic transfer switch": 78,
+      "wet stacking": 10,
+      "load bank test": 9
+    },
+    {
+      "date": "2026-09-06",
+      "automatic transfer switch": 63,
+      "wet stacking": 13,
+      "load bank test": 8
+    },
+    {
+      "date": "2026-09-13",
+      "automatic transfer switch": 57,
+      "wet stacking": 4,
+      "load bank test": 10
+    },
+    {
+      "date": "2026-09-20",
+      "automatic transfer switch": 83,
+      "wet stacking": 16,
+      "load bank test": 19
+    },
+    {
+      "date": "2026-09-27",
+      "automatic transfer switch": 64,
+      "wet stacking": 10,
+      "load bank test": 12
+    },
+    {
+      "date": "2026-10-04",
+      "automatic transfer switch": 41,
+      "wet stacking": 3,
+      "load bank test": 3
+    },
+    {
+      "date": "2026-10-11",
+      "automatic transfer switch": 45,
+      "wet stacking": 4,
+      "load bank test": 3
+    },
+    {
+      "date": "2026-10-18",
+      "automatic transfer switch": 37,
+      "wet stacking": 4,
+      "load bank test": 0
+    },
+    {
+      "date": "2026-10-25",
+      "automatic transfer switch": 42,
+      "wet stacking": 3,
+      "load bank test": 4
+    },
+    {
+      "date": "2026-11-01",
+      "automatic transfer switch": 47,
+      "wet stacking": 3,
+      "load bank test": 3
+    },
+    {
+      "date": "2026-11-08",
+      "automatic transfer switch": 40,
+      "wet stacking": 2,
+      "load bank test": 0
+    },
+    {
+      "date": "2026-11-15",
+      "automatic transfer switch": 47,
+      "wet stacking": 5,
+      "load bank test": 2
+    },
+    {
+      "date": "2026-11-22",
+      "automatic transfer switch": 34,
+      "wet stacking": 0,
+      "load bank test": 3
+    },
+    {
+      "date": "2026-11-29",
+      "automatic transfer switch": 32,
+      "wet stacking": 1,
+      "load bank test": 1
+    },
+    {
+      "date": "2026-12-06",
+      "automatic transfer switch": 30,
+      "wet stacking": 3,
+      "load bank test": 3
+    },
+    {
+      "date": "2026-12-13",
+      "automatic transfer switch": 28,
+      "wet stacking": 3,
+      "load bank test": 3
+    }
+  ]
+}
