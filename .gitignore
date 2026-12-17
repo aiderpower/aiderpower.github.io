@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Astro / tooling caches
+.astro/
+.svelte-kit/
+.vite/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Local env & secrets
+.env
+.env.local
+.env.*.local
+
+# WorkBuddy internal notes (not part of the deployed site)
+.workbuddy/
