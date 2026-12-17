@@ -1,0 +1,32 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getCollection } from 'astro:content';
+
+const all = await getCollection('articles', ({ data }) => !data.draft);
+const posts = all.sort((a, b) => b.data.publishDate.valueOf() - a.data.publishDate.valueOf());
+const categories = [...new Set(posts.map((p) => p.data.category))];
+---
+
+<BaseLayout
+  title="Generator Selection Guides | Aider Power"
+  description="Engineering guides on generator duty ratings, sizing, low-load operation, ATS and application-specific selection."
+>
+  <section class="section">
+    <div class="wrap">
+      <h1>Selection &amp; engineering guides</h1>
+      <p style="color:var(--ink-soft)">Written from field practice and published manufacturer ratings. No price figures — request a quotation for your specific configuration.</p>
+      <p style="color:var(--ink-soft)">Browse by topic: {categories.map((c) => <span class="tag">{c}</span>)}</p>
+      <ul class="post-list" style="margin-top:20px">
+        {posts.map((post) => (
+          <li>
+            <a href={`/articles/${post.id}/`}>{post.data.title}</a>
+            <div class="post-meta">
+              <span class="tag">{post.data.category}</span>
+              {post.data.publishDate.toISOString().slice(0, 10)} · {post.data.description}
+            </div>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+</BaseLayout>
