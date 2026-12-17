@@ -1,0 +1,102 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import InquiryForm from '../components/InquiryForm.astro';
+---
+
+<BaseLayout
+  title="Generator Sizing Calculator — Estimate kW & kVA | Aider Power"
+  description="Free generator calculator: estimate running load, motor starting surge and an indicative kW/kVA rating. Standby vs prime, power factor and service margin included."
+>
+  <section class="section">
+    <div class="wrap">
+      <h1>Generator sizing calculator</h1>
+      <p style="color:var(--ink-soft)">
+        Enter the equipment that must stay powered. The tool estimates running demand, motor starting
+        surge and a indicative rating range. It is a screening aid — final selection needs a measured
+        load survey and the exact engine's published ratings.
+      </p>
+
+      <div class="calc" style="margin-top:24px">
+        <label for="duty">Duty</label>
+        <select id="duty">
+          <option value="standby">Standby (ESP) — occasional outages, ≤200 h/yr</option>
+          <option value="prime">Prime (PRP) — regular operation, variable load</option>
+          <option value="continuous">Continuous (COP) — 24/7 constant load</option>
+        </select>
+
+        <label for="pf">Power factor (cos φ)</label>
+        <select id="pf">
+          <option value="0.8">0.8 lagging (typical diesel)</option>
+          <option value="0.9">0.9 lagging</option>
+          <option value="1">1.0 (resistive / unity)</option>
+        </select>
+
+        <label for="running">Running load — total (kW)</label>
+        <input id="running" type="number" min="0" step="1" value="250" />
+
+        <label for="largest">Largest single motor to start (kW)</label>
+        <input id="largest" type="number" min="0" step="1" value="75" />
+
+        <label for="surge">Motor starting factor</label>
+        <select id="surge">
+          <option value="3">3× — direct-on-line motor</option>
+          <option value="2.5">2.5× — soft starter</option>
+          <option value="1.8">1.8× — VFD / reduced voltage</option>
+          <option value="1">1× — no large motor starting</option>
+        </select>
+
+        <label for="margin">Service margin</label>
+        <select id="margin">
+          <option value="1.15">15% — well-defined load</option>
+          <option value="1.25" selected>25% — typical / some growth</option>
+          <option value="1.35">35% — uncertain or phased load</option>
+        </select>
+
+        <output id="result">Enter your load to see an indicative rating.</output>
+        <p id="note" style="font-size:0.85rem;color:var(--ink-soft)"></p>
+      </div>
+
+      <p style="margin-top:20px;font-size:0.9rem;color:var(--ink-soft)">
+        Method: steady state = running + service margin; starting case = (running − largest motor) +
+        (largest motor × starting factor). Take the larger of the two, then convert kW to kVA at the
+        chosen power factor. <a href="/articles/">Read why duty rating matters more than the kW number.</a>
+      </p>
+    </div>
+  </section>
+
+  <section class="section" style="background:var(--bg-soft);border-top:1px solid var(--line)">
+    <div class="wrap">
+      <h2>Send us your load list</h2>
+      <p style="color:var(--ink-soft)">We will return a proposed rating, duty class and configuration with reference to your site conditions.</p>
+      <div style="margin-top:20px"><InquiryForm subject="Sizing tool — load list review" /></div>
+    </div>
+  </section>
+
+  <script>
+    const ids = ['duty', 'pf', 'running', 'largest', 'surge', 'margin'] as const;
+    const els = Object.fromEntries(ids.map((id) => [id, document.getElementById(id) as HTMLInputElement | HTMLSelectElement])) as Record<typeof ids[number], HTMLInputElement | HTMLSelectElement>;
+    const result = document.getElementById('result')!;
+    const note = document.getElementById('note')!;
+
+    function calc() {
+      const running = Math.max(0, Number(els.running.value) || 0);
+      const largest = Math.min(running, Math.max(0, Number(els.largest.value) || 0));
+      const factor = Number(els.surge.value);
+      const margin = Number(els.margin.value);
+      const pf = Number(els.pf.value);
+
+      const steady = running * margin;
+      const starting = (running - largest) + largest * factor;
+      const designKw = Math.max(steady, starting);
+      const kva = designKw / pf;
+
+      result.textContent = `Indicative set rating: ≈ ${Math.round(designKw)} kW / ${Math.round(kva)} kVA at ${pf} pf`;
+      note.textContent = starting > steady
+        ? 'Starting surge governs this selection. Consider a soft starter or a parallel configuration if the gap is large.'
+        : 'Steady load with margin governs this selection. Confirm 24 h average load stays within the chosen duty rating.';
+    }
+
+    ids.forEach((id) => els[id].addEventListener('input', calc));
+    calc();
+  </script>
+</BaseLayout>
