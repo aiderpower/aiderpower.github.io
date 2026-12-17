@@ -1,0 +1,79 @@
+---
+import '../styles/global.css';
+import { SITE } from '../site.config';
+
+interface Props {
+  title?: string;
+  description?: string;
+  ogImage?: string;
+  jsonLd?: object | object[];
+  article?: boolean;
+}
+const {
+  title = SITE.title,
+  description = SITE.description,
+  ogImage,
+  jsonLd,
+  article = false,
+} = Astro.props;
+
+const canonical = new URL(Astro.url.pathname, SITE.url).href;
+const ogImageUrl = ogImage ? new URL(ogImage, SITE.url).href : undefined;
+const schema = jsonLd
+  ? Array.isArray(jsonLd)
+    ? jsonLd
+    : [jsonLd]
+  : [];
+const orgSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Organization',
+  name: SITE.brand,
+  description: SITE.identity,
+  url: SITE.url,
+};
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <meta property="og:type" content={article ? 'article' : 'website'} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    {ogImageUrl && <meta property="og:image" content={ogImageUrl} />}
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <script type="application/ld+json" set:html={JSON.stringify([orgSchema, ...schema])} />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap">
+        <a class="brand" href="/">Aider<span>Power</span> <small style="font-weight:400;color:var(--ink-soft);font-size:.8rem">· Genset Guides</small></a>
+        <nav class="nav">
+          <a href="/articles/">Guides</a>
+          <a href="/sizing-calculator/">Sizing Tool</a>
+          <a href="/contact/">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <slot />
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <p>
+          {SITE.brand} — {SITE.identity}. Engineering reference content for generator buyers and specifiers.
+          Technical data is indicative; final ratings follow the engine manufacturer's published documentation for the exact unit.
+        </p>
+        <p><a href="/contact/">Request a quotation or specification review</a></p>
+      </div>
+    </footer>
+  </body>
+</html>
