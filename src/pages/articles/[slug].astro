@@ -45,13 +45,11 @@ const articleSchema = {
   description: data.description,
   datePublished: data.publishDate.toISOString(),
   dateModified: (data.updatedDate ?? data.publishDate).toISOString(),
-  author: {
-    '@type': 'Organization',
-    name: data.author,
-    url: SITE.url,
-    description: data.authorBio,
-  },
-  publisher: { '@type': 'Organization', name: SITE.brand, url: SITE.url },
+  // Reference the single shared entity by @id instead of redeclaring a
+  // duplicate Organization node on every article. authorBio stays visible
+  // in the "Reviewed by" block, so it does not need to live in schema too.
+  author: { '@id': SITE.orgId },
+  publisher: { '@id': SITE.orgId },
   mainEntityOfPage: canonical,
   image: data.heroImage ? new URL(data.heroImage, SITE.url).href : undefined,
   about: data.standardReference ? { '@type': 'Thing', name: data.standardReference } : undefined,
