@@ -1,0 +1,334 @@
+{
+  "keywords": [
+    "generator sizing",
+    "generator calculator",
+    "generator selection"
+  ],
+  "timeframe": "today 12-m",
+  "geo": "global",
+  "avg": {
+    "generator sizing": 11.5,
+    "generator calculator": 48.8,
+    "generator selection": 16.2
+  },
+  "series": [
+    {
+      "date": "2025-12-14",
+      "generator sizing": 15,
+      "generator calculator": 39,
+      "generator selection": 15
+    },
+    {
+      "date": "2025-12-21",
+      "generator sizing": 9,
+      "generator calculator": 29,
+      "generator selection": 12
+    },
+    {
+      "date": "2025-12-28",
+      "generator sizing": 9,
+      "generator calculator": 30,
+      "generator selection": 10
+    },
+    {
+      "date": "2026-01-04",
+      "generator sizing": 8,
+      "generator calculator": 37,
+      "generator selection": 11
+    },
+    {
+      "date": "2026-01-11",
+      "generator sizing": 9,
+      "generator calculator": 37,
+      "generator selection": 14
+    },
+    {
+      "date": "2026-01-18",
+      "generator sizing": 23,
+      "generator calculator": 51,
+      "generator selection": 20
+    },
+    {
+      "date": "2026-01-25",
+      "generator sizing": 16,
+      "generator calculator": 47,
+      "generator selection": 17
+    },
+    {
+      "date": "2026-02-01",
+      "generator sizing": 13,
+      "generator calculator": 40,
+      "generator selection": 18
+    },
+    {
+      "date": "2026-02-08",
+      "generator sizing": 10,
+      "generator calculator": 36,
+      "generator selection": 17
+    },
+    {
+      "date": "2026-02-15",
+      "generator sizing": 11,
+      "generator calculator": 34,
+      "generator selection": 21
+    },
+    {
+      "date": "2026-02-22",
+      "generator sizing": 12,
+      "generator calculator": 38,
+      "generator selection": 23
+    },
+    {
+      "date": "2026-03-01",
+      "generator sizing": 17,
+      "generator calculator": 50,
+      "generator selection": 18
+    },
+    {
+      "date": "2026-03-08",
+      "generator sizing": 19,
+      "generator calculator": 54,
+      "generator selection": 21
+    },
+    {
+      "date": "2026-03-15",
+      "generator sizing": 18,
+      "generator calculator": 56,
+      "generator selection": 26
+    },
+    {
+      "date": "2026-03-22",
+      "generator sizing": 19,
+      "generator calculator": 69,
+      "generator selection": 29
+    },
+    {
+      "date": "2026-03-29",
+      "generator sizing": 17,
+      "generator calculator": 83,
+      "generator selection": 27
+    },
+    {
+      "date": "2026-04-05",
+      "generator sizing": 18,
+      "generator calculator": 94,
+      "generator selection": 26
+    },
+    {
+      "date": "2026-04-12",
+      "generator sizing": 17,
+      "generator calculator": 100,
+      "generator selection": 25
+    },
+    {
+      "date": "2026-04-19",
+      "generator sizing": 14,
+      "generator calculator": 80,
+      "generator selection": 21
+    },
+    {
+      "date": "2026-04-26",
+      "generator sizing": 12,
+      "generator calculator": 77,
+      "generator selection": 26
+    },
+    {
+      "date": "2026-05-03",
+      "generator sizing": 14,
+      "generator calculator": 90,
+      "generator selection": 25
+    },
+    {
+      "date": "2026-05-10",
+      "generator sizing": 17,
+      "generator calculator": 93,
+      "generator selection": 29
+    },
+    {
+      "date": "2026-05-17",
+      "generator sizing": 17,
+      "generator calculator": 70,
+      "generator selection": 28
+    },
+    {
+      "date": "2026-05-24",
+      "generator sizing": 15,
+      "generator calculator": 72,
+      "generator selection": 26
+    },
+    {
+      "date": "2026-05-31",
+      "generator sizing": 16,
+      "generator calculator": 72,
+      "generator selection": 31
+    },
+    {
+      "date": "2026-06-07",
+      "generator sizing": 16,
+      "generator calculator": 56,
+      "generator selection": 31
+    },
+    {
+      "date": "2026-06-14",
+      "generator sizing": 14,
+      "generator calculator": 68,
+      "generator selection": 28
+    },
+    {
+      "date": "2026-06-21",
+      "generator sizing": 18,
+      "generator calculator": 68,
+      "generator selection": 28
+    },
+    {
+      "date": "2026-06-28",
+      "generator sizing": 15,
+      "generator calculator": 51,
+      "generator selection": 24
+    },
+    {
+      "date": "2026-07-05",
+      "generator sizing": 14,
+      "generator calculator": 51,
+      "generator selection": 18
+    },
+    {
+      "date": "2026-07-12",
+      "generator sizing": 11,
+      "generator calculator": 40,
+      "generator selection": 13
+    },
+    {
+      "date": "2026-07-19",
+      "generator sizing": 14,
+      "generator calculator": 42,
+      "generator selection": 15
+    },
+    {
+      "date": "2026-07-26",
+      "generator sizing": 9,
+      "generator calculator": 42,
+      "generator selection": 14
+    },
+    {
+      "date": "2026-08-02",
+      "generator sizing": 9,
+      "generator calculator": 37,
+      "generator selection": 9
+    },
+    {
+      "date": "2026-08-09",
+      "generator sizing": 8,
+      "generator calculator": 37,
+      "generator selection": 12
+    },
+    {
+      "date": "2026-08-16",
+      "generator sizing": 8,
+      "generator calculator": 35,
+      "generator selection": 11
+    },
+    {
+      "date": "2026-08-23",
+      "generator sizing": 6,
+      "generator calculator": 37,
+      "generator selection": 9
+    },
+    {
+      "date": "2026-08-30",
+      "generator sizing": 8,
+      "generator calculator": 39,
+      "generator selection": 14
+    },
+    {
+      "date": "2026-09-06",
+      "generator sizing": 8,
+      "generator calculator": 44,
+      "generator selection": 13
+    },
+    {
+      "date": "2026-09-13",
+      "generator sizing": 14,
+      "generator calculator": 55,
+      "generator selection": 15
+    },
+    {
+      "date": "2026-09-20",
+      "generator sizing": 17,
+      "generator calculator": 88,
+      "generator selection": 22
+    },
+    {
+      "date": "2026-09-27",
+      "generator sizing": 10,
+      "generator calculator": 41,
+      "generator selection": 12
+    },
+    {
+      "date": "2026-10-04",
+      "generator sizing": 5,
+      "generator calculator": 30,
+      "generator selection": 5
+    },
+    {
+      "date": "2026-10-11",
+      "generator sizing": 5,
+      "generator calculator": 25,
+      "generator selection": 3
+    },
+    {
+      "date": "2026-10-18",
+      "generator sizing": 4,
+      "generator calculator": 27,
+      "generator selection": 3
+    },
+    {
+      "date": "2026-10-25",
+      "generator sizing": 4,
+      "generator calculator": 28,
+      "generator selection": 2
+    },
+    {
+      "date": "2026-11-01",
+      "generator sizing": 4,
+      "generator calculator": 28,
+      "generator selection": 3
+    },
+    {
+      "date": "2026-11-08",
+      "generator sizing": 3,
+      "generator calculator": 28,
+      "generator selection": 3
+    },
+    {
+      "date": "2026-11-15",
+      "generator sizing": 4,
+      "generator calculator": 29,
+      "generator selection": 4
+    },
+    {
+      "date": "2026-11-22",
+      "generator sizing": 4,
+      "generator calculator": 22,
+      "generator selection": 3
+    },
+    {
+      "date": "2026-11-29",
+      "generator sizing": 4,
+      "generator calculator": 23,
+      "generator selection": 6
+    },
+    {
+      "date": "2026-12-06",
+      "generator sizing": 3,
+      "generator calculator": 20,
+      "generator selection": 2
+    },
+    {
+      "date": "2026-12-13",
+      "generator sizing": 3,
+      "generator calculator": 18,
+      "generator selection": 2
+    }
+  ]
+}
