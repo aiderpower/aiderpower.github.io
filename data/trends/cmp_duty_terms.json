@@ -1,0 +1,334 @@
+{
+  "keywords": [
+    "standby generator",
+    "prime generator",
+    "continuous generator"
+  ],
+  "timeframe": "today 12-m",
+  "geo": "global",
+  "avg": {
+    "standby generator": 13.8,
+    "prime generator": 3.2,
+    "continuous generator": 1.2
+  },
+  "series": [
+    {
+      "date": "2025-12-14",
+      "standby generator": 3,
+      "prime generator": 2,
+      "continuous generator": 1
+    },
+    {
+      "date": "2025-12-21",
+      "standby generator": 2,
+      "prime generator": 2,
+      "continuous generator": 1
+    },
+    {
+      "date": "2025-12-28",
+      "standby generator": 2,
+      "prime generator": 2,
+      "continuous generator": 1
+    },
+    {
+      "date": "2026-01-04",
+      "standby generator": 2,
+      "prime generator": 2,
+      "continuous generator": 1
+    },
+    {
+      "date": "2026-01-11",
+      "standby generator": 2,
+      "prime generator": 2,
+      "continuous generator": 1
+    },
+    {
+      "date": "2026-01-18",
+      "standby generator": 5,
+      "prime generator": 3,
+      "continuous generator": 1
+    },
+    {
+      "date": "2026-01-25",
+      "standby generator": 5,
+      "prime generator": 3,
+      "continuous generator": 1
+    },
+    {
+      "date": "2026-02-01",
+      "standby generator": 3,
+      "prime generator": 2,
+      "continuous generator": 1
+    },
+    {
+      "date": "2026-02-08",
+      "standby generator": 3,
+      "prime generator": 2,
+      "continuous generator": 1
+    },
+    {
+      "date": "2026-02-15",
+      "standby generator": 3,
+      "prime generator": 3,
+      "continuous generator": 1
+    },
+    {
+      "date": "2026-02-22",
+      "standby generator": 5,
+      "prime generator": 3,
+      "continuous generator": 1
+    },
+    {
+      "date": "2026-03-01",
+      "standby generator": 13,
+      "prime generator": 3,
+      "continuous generator": 1
+    },
+    {
+      "date": "2026-03-08",
+      "standby generator": 18,
+      "prime generator": 3,
+      "continuous generator": 1
+    },
+    {
+      "date": "2026-03-15",
+      "standby generator": 14,
+      "prime generator": 4,
+      "continuous generator": 1
+    },
+    {
+      "date": "2026-03-22",
+      "standby generator": 14,
+      "prime generator": 4,
+      "continuous generator": 2
+    },
+    {
+      "date": "2026-03-29",
+      "standby generator": 14,
+      "prime generator": 5,
+      "continuous generator": 2
+    },
+    {
+      "date": "2026-04-05",
+      "standby generator": 13,
+      "prime generator": 4,
+      "continuous generator": 2
+    },
+    {
+      "date": "2026-04-12",
+      "standby generator": 11,
+      "prime generator": 5,
+      "continuous generator": 2
+    },
+    {
+      "date": "2026-04-19",
+      "standby generator": 9,
+      "prime generator": 4,
+      "continuous generator": 1
+    },
+    {
+      "date": "2026-04-26",
+      "standby generator": 13,
+      "prime generator": 4,
+      "continuous generator": 1
+    },
+    {
+      "date": "2026-05-03",
+      "standby generator": 20,
+      "prime generator": 4,
+      "continuous generator": 1
+    },
+    {
+      "date": "2026-05-10",
+      "standby generator": 38,
+      "prime generator": 6,
+      "continuous generator": 2
+    },
+    {
+      "date": "2026-05-17",
+      "standby generator": 11,
+      "prime generator": 6,
+      "continuous generator": 2
+    },
+    {
+      "date": "2026-05-24",
+      "standby generator": 10,
+      "prime generator": 6,
+      "continuous generator": 2
+    },
+    {
+      "date": "2026-05-31",
+      "standby generator": 14,
+      "prime generator": 6,
+      "continuous generator": 2
+    },
+    {
+      "date": "2026-06-07",
+      "standby generator": 11,
+      "prime generator": 5,
+      "continuous generator": 3
+    },
+    {
+      "date": "2026-06-14",
+      "standby generator": 41,
+      "prime generator": 5,
+      "continuous generator": 2
+    },
+    {
+      "date": "2026-06-21",
+      "standby generator": 43,
+      "prime generator": 7,
+      "continuous generator": 2
+    },
+    {
+      "date": "2026-06-28",
+      "standby generator": 6,
+      "prime generator": 4,
+      "continuous generator": 2
+    },
+    {
+      "date": "2026-07-05",
+      "standby generator": 9,
+      "prime generator": 4,
+      "continuous generator": 2
+    },
+    {
+      "date": "2026-07-12",
+      "standby generator": 6,
+      "prime generator": 2,
+      "continuous generator": 1
+    },
+    {
+      "date": "2026-07-19",
+      "standby generator": 9,
+      "prime generator": 3,
+      "continuous generator": 2
+    },
+    {
+      "date": "2026-07-26",
+      "standby generator": 19,
+      "prime generator": 3,
+      "continuous generator": 1
+    },
+    {
+      "date": "2026-08-02",
+      "standby generator": 13,
+      "prime generator": 2,
+      "continuous generator": 1
+    },
+    {
+      "date": "2026-08-09",
+      "standby generator": 8,
+      "prime generator": 2,
+      "continuous generator": 1
+    },
+    {
+      "date": "2026-08-16",
+      "standby generator": 10,
+      "prime generator": 3,
+      "continuous generator": 1
+    },
+    {
+      "date": "2026-08-23",
+      "standby generator": 15,
+      "prime generator": 6,
+      "continuous generator": 1
+    },
+    {
+      "date": "2026-08-30",
+      "standby generator": 25,
+      "prime generator": 7,
+      "continuous generator": 2
+    },
+    {
+      "date": "2026-09-06",
+      "standby generator": 33,
+      "prime generator": 5,
+      "continuous generator": 2
+    },
+    {
+      "date": "2026-09-13",
+      "standby generator": 60,
+      "prime generator": 4,
+      "continuous generator": 1
+    },
+    {
+      "date": "2026-09-20",
+      "standby generator": 100,
+      "prime generator": 6,
+      "continuous generator": 3
+    },
+    {
+      "date": "2026-09-27",
+      "standby generator": 35,
+      "prime generator": 2,
+      "continuous generator": 1
+    },
+    {
+      "date": "2026-10-04",
+      "standby generator": 10,
+      "prime generator": 1,
+      "continuous generator": 0
+    },
+    {
+      "date": "2026-10-11",
+      "standby generator": 3,
+      "prime generator": 1,
+      "continuous generator": 0
+    },
+    {
+      "date": "2026-10-18",
+      "standby generator": 4,
+      "prime generator": 1,
+      "continuous generator": 0
+    },
+    {
+      "date": "2026-10-25",
+      "standby generator": 5,
+      "prime generator": 1,
+      "continuous generator": 0
+    },
+    {
+      "date": "2026-11-01",
+      "standby generator": 5,
+      "prime generator": 1,
+      "continuous generator": 0
+    },
+    {
+      "date": "2026-11-08",
+      "standby generator": 3,
+      "prime generator": 1,
+      "continuous generator": 0
+    },
+    {
+      "date": "2026-11-15",
+      "standby generator": 3,
+      "prime generator": 1,
+      "continuous generator": 0
+    },
+    {
+      "date": "2026-11-22",
+      "standby generator": 2,
+      "prime generator": 1,
+      "continuous generator": 0
+    },
+    {
+      "date": "2026-11-29",
+      "standby generator": 2,
+      "prime generator": 1,
+      "continuous generator": 0
+    },
+    {
+      "date": "2026-12-06",
+      "standby generator": 2,
+      "prime generator": 1,
+      "continuous generator": 0
+    },
+    {
+      "date": "2026-12-13",
+      "standby generator": 2,
+      "prime generator": 1,
+      "continuous generator": 0
+    }
+  ]
+}
