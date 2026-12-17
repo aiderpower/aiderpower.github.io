@@ -1,0 +1,92 @@
+{
+  "keyword": "generator sizing",
+  "timeframe": "today 12-m",
+  "top": [
+    {
+      "query": "home generator sizing",
+      "value": "100"
+    },
+    {
+      "query": "generator sizing guide",
+      "value": "89"
+    },
+    {
+      "query": "standby generator sizing",
+      "value": "59"
+    },
+    {
+      "query": "generator sizing chart",
+      "value": "50"
+    },
+    {
+      "query": "generac",
+      "value": "48"
+    },
+    {
+      "query": "generac sizing",
+      "value": "48"
+    },
+    {
+      "query": "generac generator",
+      "value": "48"
+    },
+    {
+      "query": "generator sizing calculator",
+      "value": "48"
+    },
+    {
+      "query": "sizing whole house generator",
+      "value": "36"
+    },
+    {
+      "query": "whole house generator",
+      "value": "35"
+    },
+    {
+      "query": "backup generator sizing",
+      "value": "32"
+    },
+    {
+      "query": "portable generator sizing",
+      "value": "28"
+    },
+    {
+      "query": "emergency generator sizing",
+      "value": "18"
+    },
+    {
+      "query": "kohler generator sizing",
+      "value": "17"
+    },
+    {
+      "query": "whole home generator sizing",
+      "value": "16"
+    }
+  ],
+  "rising": [
+    {
+      "query": "standby generator sizing",
+      "value": "100"
+    },
+    {
+      "query": "backup generator sizing",
+      "value": "50"
+    },
+    {
+      "query": "generator sizing guide",
+      "value": "50"
+    },
+    {
+      "query": "home generator sizing",
+      "value": "50"
+    },
+    {
+      "query": "portable generator sizing",
+      "value": "50"
+    },
+    {
+      "query": "generac sizing",
+      "value": "40"
+    }
+  ]
+}
