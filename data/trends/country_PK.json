@@ -1,0 +1,222 @@
+{
+  "geo": "PK",
+  "label": "Pakistan",
+  "keyword": "diesel generator",
+  "avg": {
+    "diesel generator": 30.4
+  },
+  "series": [
+    {
+      "date": "2025-12-14",
+      "diesel generator": 0
+    },
+    {
+      "date": "2025-12-21",
+      "diesel generator": 0
+    },
+    {
+      "date": "2025-12-28",
+      "diesel generator": 0
+    },
+    {
+      "date": "2026-01-04",
+      "diesel generator": 49
+    },
+    {
+      "date": "2026-01-11",
+      "diesel generator": 0
+    },
+    {
+      "date": "2026-01-18",
+      "diesel generator": 78
+    },
+    {
+      "date": "2026-01-25",
+      "diesel generator": 88
+    },
+    {
+      "date": "2026-02-01",
+      "diesel generator": 0
+    },
+    {
+      "date": "2026-02-08",
+      "diesel generator": 100
+    },
+    {
+      "date": "2026-02-15",
+      "diesel generator": 57
+    },
+    {
+      "date": "2026-02-22",
+      "diesel generator": 80
+    },
+    {
+      "date": "2026-03-01",
+      "diesel generator": 0
+    },
+    {
+      "date": "2026-03-08",
+      "diesel generator": 0
+    },
+    {
+      "date": "2026-03-15",
+      "diesel generator": 54
+    },
+    {
+      "date": "2026-03-22",
+      "diesel generator": 0
+    },
+    {
+      "date": "2026-03-29",
+      "diesel generator": 49
+    },
+    {
+      "date": "2026-04-05",
+      "diesel generator": 58
+    },
+    {
+      "date": "2026-04-12",
+      "diesel generator": 83
+    },
+    {
+      "date": "2026-04-19",
+      "diesel generator": 49
+    },
+    {
+      "date": "2026-04-26",
+      "diesel generator": 0
+    },
+    {
+      "date": "2026-05-03",
+      "diesel generator": 81
+    },
+    {
+      "date": "2026-05-10",
+      "diesel generator": 54
+    },
+    {
+      "date": "2026-05-17",
+      "diesel generator": 0
+    },
+    {
+      "date": "2026-05-24",
+      "diesel generator": 0
+    },
+    {
+      "date": "2026-05-31",
+      "diesel generator": 71
+    },
+    {
+      "date": "2026-06-07",
+      "diesel generator": 0
+    },
+    {
+      "date": "2026-06-14",
+      "diesel generator": 44
+    },
+    {
+      "date": "2026-06-21",
+      "diesel generator": 0
+    },
+    {
+      "date": "2026-06-28",
+      "diesel generator": 59
+    },
+    {
+      "date": "2026-07-05",
+      "diesel generator": 43
+    },
+    {
+      "date": "2026-07-12",
+      "diesel generator": 62
+    },
+    {
+      "date": "2026-07-19",
+      "diesel generator": 58
+    },
+    {
+      "date": "2026-07-26",
+      "diesel generator": 44
+    },
+    {
+      "date": "2026-08-02",
+      "diesel generator": 0
+    },
+    {
+      "date": "2026-08-09",
+      "diesel generator": 0
+    },
+    {
+      "date": "2026-08-16",
+      "diesel generator": 47
+    },
+    {
+      "date": "2026-08-23",
+      "diesel generator": 0
+    },
+    {
+      "date": "2026-08-30",
+      "diesel generator": 54
+    },
+    {
+      "date": "2026-09-06",
+      "diesel generator": 0
+    },
+    {
+      "date": "2026-09-13",
+      "diesel generator": 64
+    },
+    {
+      "date": "2026-09-20",
+      "diesel generator": 0
+    },
+    {
+      "date": "2026-09-27",
+      "diesel generator": 0
+    },
+    {
+      "date": "2026-10-04",
+      "diesel generator": 80
+    },
+    {
+      "date": "2026-10-11",
+      "diesel generator": 0
+    },
+    {
+      "date": "2026-10-18",
+      "diesel generator": 0
+    },
+    {
+      "date": "2026-10-25",
+      "diesel generator": 0
+    },
+    {
+      "date": "2026-11-01",
+      "diesel generator": 0
+    },
+    {
+      "date": "2026-11-08",
+      "diesel generator": 0
+    },
+    {
+      "date": "2026-11-15",
+      "diesel generator": 0
+    },
+    {
+      "date": "2026-11-22",
+      "diesel generator": 0
+    },
+    {
+      "date": "2026-11-29",
+      "diesel generator": 12
+    },
+    {
+      "date": "2026-12-06",
+      "diesel generator": 44
+    },
+    {
+      "date": "2026-12-13",
+      "diesel generator": 49
+    }
+  ]
+}
