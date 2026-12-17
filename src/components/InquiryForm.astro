@@ -1,0 +1,103 @@
+---
+import { INQUIRY } from '../site.config';
+
+interface Props {
+  subject?: string;
+  compact?: boolean;
+}
+const { subject = 'Website inquiry — Aider Power Genset Guides', compact = false } = Astro.props;
+const isApi = INQUIRY.mode === 'api';
+---
+
+{isApi ? (
+  <form id="inquiry-form" class="stack" data-mode="api" data-endpoint={INQUIRY.apiEndpoint}>
+    <div class="form-grid">
+      <div><label for="name">Name *</label><input id="name" name="customerName" required placeholder="Your name" /></div>
+      <div><label for="company">Company</label><input id="company" name="company" placeholder="Company name" /></div>
+      <div><label for="email">Email *</label><input id="email" name="email" type="email" required placeholder="you@company.com" /></div>
+      <div><label for="phone">Phone</label><input id="phone" name="phone" type="tel" placeholder="+00 000 000 000" /></div>
+      <div class="full"><label for="country">Country *</label><input id="country" name="country" required placeholder="e.g. Pakistan" /></div>
+      <div class="full"><label for="message">Your requirement *</label><textarea id="message" name="message" rows={5} required placeholder="Power range, duty (standby/prime), application, voltage & frequency, quantity, target market..."></textarea></div>
+    </div>
+    <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
+    <p class="form-status" id="form-status" role="status"></p>
+    <button class="btn" type="submit">Send inquiry</button>
+  </form>
+) : (
+  <form id="inquiry-form" class="stack" data-mode="formsubmit" action={INQUIRY.formsubmitEndpoint} method="POST">
+    <input type="hidden" name="_subject" value={subject} />
+    <input type="hidden" name="_captcha" value="false" />
+    <input type="hidden" name="_template" value="table" />
+    <input type="hidden" name="_next" value={INQUIRY.thanksPath} />
+    <div class="form-grid">
+      <div><label for="name">Name *</label><input id="name" name="name" required placeholder="Your name" /></div>
+      <div><label for="company">Company</label><input id="company" name="company" placeholder="Company name" /></div>
+      <div><label for="email">Email *</label><input id="email" name="email" type="email" required placeholder="you@company.com" /></div>
+      <div><label for="phone">Phone</label><input id="phone" name="phone" type="tel" placeholder="+00 000 000 000" /></div>
+      <div><label for="country">Country *</label><input id="country" name="country" required placeholder="e.g. Pakistan" /></div>
+      <div><label for="application">Application / interest</label>
+        <select id="application" name="application">
+          <option value="">Select…</option>
+          <option value="Standby / backup power">Standby / backup power</option>
+          <option value="Prime / continuous power">Prime / continuous power</option>
+          <option value="Data center">Data center</option>
+          <option value="Mining & oil field">Mining & oil field</option>
+          <option value="Hospital / healthcare">Hospital / healthcare</option>
+          <option value="Construction site">Construction site</option>
+          <option value="Telecom tower">Telecom tower</option>
+          <option value="Other">Other</option>
+        </select>
+      </div>
+      <div class="full"><label for="message">Your requirement *</label><textarea id="message" name="message" rows={5} required placeholder="Power range, duty (standby/prime), application, voltage & frequency, quantity, target market..."></textarea></div>
+    </div>
+    <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
+    <button class="btn" type="submit">Send inquiry</button>
+  </form>
+)}
+
+<script>
+  const form = document.getElementById('inquiry-form') as HTMLFormElement | null;
+  if (form && form.dataset.mode === 'api') {
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const status = document.getElementById('form-status')!;
+      const btn = form.querySelector('button[type=submit]') as HTMLButtonElement;
+      const data = new FormData(form);
+      const payload = {
+        customerName: data.get('customerName'),
+        company: data.get('company'),
+        email: data.get('email'),
+        phone: data.get('phone'),
+        country: data.get('country'),
+        message: data.get('message'),
+        source: 'github-pages-guides',
+        sourceContext: {
+          site: 'genset-guides',
+          page: location.pathname,
+          referrer: document.referrer || undefined,
+        },
+      };
+      btn.disabled = true;
+      status.textContent = 'Sending…';
+      try {
+        const res = await fetch(form.dataset.endpoint!, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload),
+        });
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        status.textContent = 'Thank you — we will be in touch shortly.';
+        form.reset();
+      } catch {
+        status.textContent = 'Something went wrong. Please email us directly.';
+      } finally {
+        btn.disabled = false;
+      }
+    });
+  }
+</script>
+
+<style>
+  .stack { display: grid; gap: 18px; }
+  .form-status { color: var(--brand-dark); font-weight: 600; min-height: 1.2em; }
+</style>
