@@ -27,9 +27,13 @@ const schema = jsonLd
 const orgSchema = {
   '@context': 'https://schema.org',
   '@type': 'Organization',
+  // Same @id as voltgenax.com's OrganizationSchema — declares one shared entity
+  // across both domains. url stays this site's own; @id is the stable identifier.
+  '@id': SITE.orgId,
   name: SITE.brand,
   description: SITE.identity,
   url: SITE.url,
+  sameAs: [SITE.orgSameAs],
 };
 ---
 
