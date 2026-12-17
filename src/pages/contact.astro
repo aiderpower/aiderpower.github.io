@@ -1,0 +1,37 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import InquiryForm from '../components/InquiryForm.astro';
+import { SITE } from '../site.config';
+
+const sent = Astro.url.searchParams.get('sent') === '1';
+---
+
+<BaseLayout
+  title="Contact Aider Power | Generator Specification & Quotation"
+  description="Send your generator load profile, duty requirement and target market. Aider Power returns a rating range and configuration notes."
+>
+  <section class="section">
+    <div class="wrap">
+      <h1>Request a specification review</h1>
+      <p style="color:var(--ink-soft)">
+        Give us as much of the following as you have: total running load, largest motor to start,
+        duty (standby / prime / continuous), application, voltage and frequency, quantity, and
+        destination market. Quotations are issued after the technical scope is agreed.
+      </p>
+
+      {sent && (
+        <div class="answer-box" style="border-left-color:#16a34a">
+          <strong>Thank you.</strong> Your inquiry has been received. Our team will reply by email shortly.
+        </div>
+      )}
+
+      <div style="margin-top:24px;max-width:720px">
+        <InquiryForm subject="New inquiry — Genset Guides site" />
+      </div>
+
+      <p style="margin-top:24px;font-size:0.9rem;color:var(--ink-soft)">
+        Prefer email? Write to <a href={`mailto:${SITE.salesEmail}`}>{SITE.salesEmail}</a>.
+      </p>
+    </div>
+  </section>
+</BaseLayout>
