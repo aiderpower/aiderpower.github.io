@@ -1,0 +1,334 @@
+{
+  "keywords": [
+    "diesel generator",
+    "gas generator",
+    "silent generator"
+  ],
+  "timeframe": "today 12-m",
+  "geo": "global",
+  "avg": {
+    "diesel generator": 31.4,
+    "gas generator": 34.4,
+    "silent generator": 6.2
+  },
+  "series": [
+    {
+      "date": "2025-12-14",
+      "diesel generator": 30,
+      "gas generator": 26,
+      "silent generator": 5
+    },
+    {
+      "date": "2025-12-21",
+      "diesel generator": 25,
+      "gas generator": 19,
+      "silent generator": 4
+    },
+    {
+      "date": "2025-12-28",
+      "diesel generator": 23,
+      "gas generator": 21,
+      "silent generator": 4
+    },
+    {
+      "date": "2026-01-04",
+      "diesel generator": 29,
+      "gas generator": 21,
+      "silent generator": 4
+    },
+    {
+      "date": "2026-01-11",
+      "diesel generator": 30,
+      "gas generator": 21,
+      "silent generator": 4
+    },
+    {
+      "date": "2026-01-18",
+      "diesel generator": 38,
+      "gas generator": 100,
+      "silent generator": 5
+    },
+    {
+      "date": "2026-01-25",
+      "diesel generator": 37,
+      "gas generator": 51,
+      "silent generator": 5
+    },
+    {
+      "date": "2026-02-01",
+      "diesel generator": 34,
+      "gas generator": 34,
+      "silent generator": 5
+    },
+    {
+      "date": "2026-02-08",
+      "diesel generator": 40,
+      "gas generator": 30,
+      "silent generator": 10
+    },
+    {
+      "date": "2026-02-15",
+      "diesel generator": 41,
+      "gas generator": 34,
+      "silent generator": 11
+    },
+    {
+      "date": "2026-02-22",
+      "diesel generator": 33,
+      "gas generator": 32,
+      "silent generator": 7
+    },
+    {
+      "date": "2026-03-01",
+      "diesel generator": 35,
+      "gas generator": 33,
+      "silent generator": 5
+    },
+    {
+      "date": "2026-03-08",
+      "diesel generator": 35,
+      "gas generator": 38,
+      "silent generator": 6
+    },
+    {
+      "date": "2026-03-15",
+      "diesel generator": 34,
+      "gas generator": 34,
+      "silent generator": 6
+    },
+    {
+      "date": "2026-03-22",
+      "diesel generator": 38,
+      "gas generator": 36,
+      "silent generator": 7
+    },
+    {
+      "date": "2026-03-29",
+      "diesel generator": 41,
+      "gas generator": 50,
+      "silent generator": 8
+    },
+    {
+      "date": "2026-04-05",
+      "diesel generator": 45,
+      "gas generator": 43,
+      "silent generator": 8
+    },
+    {
+      "date": "2026-04-12",
+      "diesel generator": 39,
+      "gas generator": 43,
+      "silent generator": 8
+    },
+    {
+      "date": "2026-04-19",
+      "diesel generator": 39,
+      "gas generator": 35,
+      "silent generator": 7
+    },
+    {
+      "date": "2026-04-26",
+      "diesel generator": 32,
+      "gas generator": 36,
+      "silent generator": 7
+    },
+    {
+      "date": "2026-05-03",
+      "diesel generator": 34,
+      "gas generator": 37,
+      "silent generator": 8
+    },
+    {
+      "date": "2026-05-10",
+      "diesel generator": 39,
+      "gas generator": 47,
+      "silent generator": 9
+    },
+    {
+      "date": "2026-05-17",
+      "diesel generator": 59,
+      "gas generator": 49,
+      "silent generator": 17
+    },
+    {
+      "date": "2026-05-24",
+      "diesel generator": 41,
+      "gas generator": 41,
+      "silent generator": 9
+    },
+    {
+      "date": "2026-05-31",
+      "diesel generator": 40,
+      "gas generator": 39,
+      "silent generator": 8
+    },
+    {
+      "date": "2026-06-07",
+      "diesel generator": 37,
+      "gas generator": 41,
+      "silent generator": 7
+    },
+    {
+      "date": "2026-06-14",
+      "diesel generator": 35,
+      "gas generator": 43,
+      "silent generator": 7
+    },
+    {
+      "date": "2026-06-21",
+      "diesel generator": 38,
+      "gas generator": 40,
+      "silent generator": 8
+    },
+    {
+      "date": "2026-06-28",
+      "diesel generator": 32,
+      "gas generator": 35,
+      "silent generator": 7
+    },
+    {
+      "date": "2026-07-05",
+      "diesel generator": 33,
+      "gas generator": 37,
+      "silent generator": 7
+    },
+    {
+      "date": "2026-07-12",
+      "diesel generator": 28,
+      "gas generator": 26,
+      "silent generator": 6
+    },
+    {
+      "date": "2026-07-19",
+      "diesel generator": 32,
+      "gas generator": 32,
+      "silent generator": 6
+    },
+    {
+      "date": "2026-07-26",
+      "diesel generator": 31,
+      "gas generator": 32,
+      "silent generator": 5
+    },
+    {
+      "date": "2026-08-02",
+      "diesel generator": 26,
+      "gas generator": 24,
+      "silent generator": 5
+    },
+    {
+      "date": "2026-08-09",
+      "diesel generator": 31,
+      "gas generator": 35,
+      "silent generator": 6
+    },
+    {
+      "date": "2026-08-16",
+      "diesel generator": 29,
+      "gas generator": 35,
+      "silent generator": 6
+    },
+    {
+      "date": "2026-08-23",
+      "diesel generator": 30,
+      "gas generator": 30,
+      "silent generator": 7
+    },
+    {
+      "date": "2026-08-30",
+      "diesel generator": 32,
+      "gas generator": 37,
+      "silent generator": 7
+    },
+    {
+      "date": "2026-09-06",
+      "diesel generator": 31,
+      "gas generator": 36,
+      "silent generator": 7
+    },
+    {
+      "date": "2026-09-13",
+      "diesel generator": 29,
+      "gas generator": 37,
+      "silent generator": 6
+    },
+    {
+      "date": "2026-09-20",
+      "diesel generator": 31,
+      "gas generator": 47,
+      "silent generator": 7
+    },
+    {
+      "date": "2026-09-27",
+      "diesel generator": 24,
+      "gas generator": 32,
+      "silent generator": 6
+    },
+    {
+      "date": "2026-10-04",
+      "diesel generator": 21,
+      "gas generator": 24,
+      "silent generator": 5
+    },
+    {
+      "date": "2026-10-11",
+      "diesel generator": 20,
+      "gas generator": 22,
+      "silent generator": 4
+    },
+    {
+      "date": "2026-10-18",
+      "diesel generator": 21,
+      "gas generator": 19,
+      "silent generator": 5
+    },
+    {
+      "date": "2026-10-25",
+      "diesel generator": 23,
+      "gas generator": 30,
+      "silent generator": 5
+    },
+    {
+      "date": "2026-11-01",
+      "diesel generator": 23,
+      "gas generator": 33,
+      "silent generator": 4
+    },
+    {
+      "date": "2026-11-08",
+      "diesel generator": 23,
+      "gas generator": 29,
+      "silent generator": 4
+    },
+    {
+      "date": "2026-11-15",
+      "diesel generator": 22,
+      "gas generator": 33,
+      "silent generator": 4
+    },
+    {
+      "date": "2026-11-22",
+      "diesel generator": 19,
+      "gas generator": 27,
+      "silent generator": 4
+    },
+    {
+      "date": "2026-11-29",
+      "diesel generator": 18,
+      "gas generator": 23,
+      "silent generator": 3
+    },
+    {
+      "date": "2026-12-06",
+      "diesel generator": 17,
+      "gas generator": 18,
+      "silent generator": 3
+    },
+    {
+      "date": "2026-12-13",
+      "diesel generator": 18,
+      "gas generator": 18,
+      "silent generator": 3
+    }
+  ]
+}
