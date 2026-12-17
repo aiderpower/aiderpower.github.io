@@ -1,0 +1,1323 @@
+{
+  "keywords": [
+    "diesel generator",
+    "automatic transfer switch"
+  ],
+  "timeframe": "today 5-y",
+  "avg": {
+    "diesel generator": 35.2,
+    "automatic transfer switch": 5.1
+  },
+  "series": [
+    {
+      "date": "2021-12-12",
+      "diesel generator": 28,
+      "automatic transfer switch": 3
+    },
+    {
+      "date": "2021-12-19",
+      "diesel generator": 29,
+      "automatic transfer switch": 3
+    },
+    {
+      "date": "2021-12-26",
+      "diesel generator": 23,
+      "automatic transfer switch": 3
+    },
+    {
+      "date": "2022-01-02",
+      "diesel generator": 27,
+      "automatic transfer switch": 3
+    },
+    {
+      "date": "2022-01-09",
+      "diesel generator": 28,
+      "automatic transfer switch": 3
+    },
+    {
+      "date": "2022-01-16",
+      "diesel generator": 27,
+      "automatic transfer switch": 3
+    },
+    {
+      "date": "2022-01-23",
+      "diesel generator": 27,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2022-01-30",
+      "diesel generator": 29,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2022-02-06",
+      "diesel generator": 27,
+      "automatic transfer switch": 3
+    },
+    {
+      "date": "2022-02-13",
+      "diesel generator": 28,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2022-02-20",
+      "diesel generator": 32,
+      "automatic transfer switch": 3
+    },
+    {
+      "date": "2022-02-27",
+      "diesel generator": 34,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2022-03-06",
+      "diesel generator": 34,
+      "automatic transfer switch": 3
+    },
+    {
+      "date": "2022-03-13",
+      "diesel generator": 30,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2022-03-20",
+      "diesel generator": 30,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2022-03-27",
+      "diesel generator": 28,
+      "automatic transfer switch": 3
+    },
+    {
+      "date": "2022-04-03",
+      "diesel generator": 27,
+      "automatic transfer switch": 3
+    },
+    {
+      "date": "2022-04-10",
+      "diesel generator": 27,
+      "automatic transfer switch": 3
+    },
+    {
+      "date": "2022-04-17",
+      "diesel generator": 28,
+      "automatic transfer switch": 3
+    },
+    {
+      "date": "2022-04-24",
+      "diesel generator": 27,
+      "automatic transfer switch": 3
+    },
+    {
+      "date": "2022-05-01",
+      "diesel generator": 26,
+      "automatic transfer switch": 3
+    },
+    {
+      "date": "2022-05-08",
+      "diesel generator": 27,
+      "automatic transfer switch": 3
+    },
+    {
+      "date": "2022-05-15",
+      "diesel generator": 25,
+      "automatic transfer switch": 3
+    },
+    {
+      "date": "2022-05-22",
+      "diesel generator": 25,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2022-05-29",
+      "diesel generator": 26,
+      "automatic transfer switch": 3
+    },
+    {
+      "date": "2022-06-05",
+      "diesel generator": 27,
+      "automatic transfer switch": 3
+    },
+    {
+      "date": "2022-06-12",
+      "diesel generator": 28,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2022-06-19",
+      "diesel generator": 29,
+      "automatic transfer switch": 3
+    },
+    {
+      "date": "2022-06-26",
+      "diesel generator": 31,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2022-07-03",
+      "diesel generator": 33,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2022-07-10",
+      "diesel generator": 32,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2022-07-17",
+      "diesel generator": 29,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2022-07-24",
+      "diesel generator": 28,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2022-07-31",
+      "diesel generator": 30,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2022-08-07",
+      "diesel generator": 30,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2022-08-14",
+      "diesel generator": 29,
+      "automatic transfer switch": 3
+    },
+    {
+      "date": "2022-08-21",
+      "diesel generator": 31,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2022-08-28",
+      "diesel generator": 31,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2022-09-04",
+      "diesel generator": 33,
+      "automatic transfer switch": 3
+    },
+    {
+      "date": "2022-09-11",
+      "diesel generator": 33,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2022-09-18",
+      "diesel generator": 36,
+      "automatic transfer switch": 5
+    },
+    {
+      "date": "2022-09-25",
+      "diesel generator": 38,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2022-10-02",
+      "diesel generator": 35,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2022-10-09",
+      "diesel generator": 32,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2022-10-16",
+      "diesel generator": 34,
+      "automatic transfer switch": 3
+    },
+    {
+      "date": "2022-10-23",
+      "diesel generator": 31,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2022-10-30",
+      "diesel generator": 31,
+      "automatic transfer switch": 3
+    },
+    {
+      "date": "2022-11-06",
+      "diesel generator": 28,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2022-11-13",
+      "diesel generator": 29,
+      "automatic transfer switch": 3
+    },
+    {
+      "date": "2022-11-20",
+      "diesel generator": 32,
+      "automatic transfer switch": 3
+    },
+    {
+      "date": "2022-11-27",
+      "diesel generator": 33,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2022-12-04",
+      "diesel generator": 32,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2022-12-11",
+      "diesel generator": 29,
+      "automatic transfer switch": 3
+    },
+    {
+      "date": "2022-12-18",
+      "diesel generator": 30,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2022-12-25",
+      "diesel generator": 27,
+      "automatic transfer switch": 3
+    },
+    {
+      "date": "2023-01-01",
+      "diesel generator": 23,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2023-01-08",
+      "diesel generator": 26,
+      "automatic transfer switch": 3
+    },
+    {
+      "date": "2023-01-15",
+      "diesel generator": 27,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2023-01-22",
+      "diesel generator": 25,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2023-01-29",
+      "diesel generator": 25,
+      "automatic transfer switch": 3
+    },
+    {
+      "date": "2023-02-05",
+      "diesel generator": 25,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2023-02-12",
+      "diesel generator": 24,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2023-02-19",
+      "diesel generator": 25,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2023-02-26",
+      "diesel generator": 27,
+      "automatic transfer switch": 3
+    },
+    {
+      "date": "2023-03-05",
+      "diesel generator": 23,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2023-03-12",
+      "diesel generator": 24,
+      "automatic transfer switch": 3
+    },
+    {
+      "date": "2023-03-19",
+      "diesel generator": 23,
+      "automatic transfer switch": 3
+    },
+    {
+      "date": "2023-03-26",
+      "diesel generator": 23,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2023-04-02",
+      "diesel generator": 23,
+      "automatic transfer switch": 3
+    },
+    {
+      "date": "2023-04-09",
+      "diesel generator": 23,
+      "automatic transfer switch": 3
+    },
+    {
+      "date": "2023-04-16",
+      "diesel generator": 23,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2023-04-23",
+      "diesel generator": 23,
+      "automatic transfer switch": 3
+    },
+    {
+      "date": "2023-04-30",
+      "diesel generator": 23,
+      "automatic transfer switch": 3
+    },
+    {
+      "date": "2023-05-07",
+      "diesel generator": 24,
+      "automatic transfer switch": 3
+    },
+    {
+      "date": "2023-05-14",
+      "diesel generator": 27,
+      "automatic transfer switch": 3
+    },
+    {
+      "date": "2023-05-21",
+      "diesel generator": 28,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2023-05-28",
+      "diesel generator": 27,
+      "automatic transfer switch": 3
+    },
+    {
+      "date": "2023-06-04",
+      "diesel generator": 28,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2023-06-11",
+      "diesel generator": 28,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2023-06-18",
+      "diesel generator": 28,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2023-06-25",
+      "diesel generator": 27,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2023-07-02",
+      "diesel generator": 27,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2023-07-09",
+      "diesel generator": 28,
+      "automatic transfer switch": 3
+    },
+    {
+      "date": "2023-07-16",
+      "diesel generator": 29,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2023-07-23",
+      "diesel generator": 28,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2023-07-30",
+      "diesel generator": 28,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2023-08-06",
+      "diesel generator": 27,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2023-08-13",
+      "diesel generator": 26,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2023-08-20",
+      "diesel generator": 28,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2023-08-27",
+      "diesel generator": 27,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2023-09-03",
+      "diesel generator": 27,
+      "automatic transfer switch": 3
+    },
+    {
+      "date": "2023-09-10",
+      "diesel generator": 26,
+      "automatic transfer switch": 3
+    },
+    {
+      "date": "2023-09-17",
+      "diesel generator": 26,
+      "automatic transfer switch": 3
+    },
+    {
+      "date": "2023-09-24",
+      "diesel generator": 27,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2023-10-01",
+      "diesel generator": 25,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2023-10-08",
+      "diesel generator": 26,
+      "automatic transfer switch": 3
+    },
+    {
+      "date": "2023-10-15",
+      "diesel generator": 27,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2023-10-22",
+      "diesel generator": 26,
+      "automatic transfer switch": 3
+    },
+    {
+      "date": "2023-10-29",
+      "diesel generator": 27,
+      "automatic transfer switch": 3
+    },
+    {
+      "date": "2023-11-05",
+      "diesel generator": 25,
+      "automatic transfer switch": 3
+    },
+    {
+      "date": "2023-11-12",
+      "diesel generator": 25,
+      "automatic transfer switch": 3
+    },
+    {
+      "date": "2023-11-19",
+      "diesel generator": 26,
+      "automatic transfer switch": 3
+    },
+    {
+      "date": "2023-11-26",
+      "diesel generator": 28,
+      "automatic transfer switch": 3
+    },
+    {
+      "date": "2023-12-03",
+      "diesel generator": 28,
+      "automatic transfer switch": 3
+    },
+    {
+      "date": "2023-12-10",
+      "diesel generator": 25,
+      "automatic transfer switch": 3
+    },
+    {
+      "date": "2023-12-17",
+      "diesel generator": 24,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2023-12-24",
+      "diesel generator": 24,
+      "automatic transfer switch": 2
+    },
+    {
+      "date": "2023-12-31",
+      "diesel generator": 25,
+      "automatic transfer switch": 3
+    },
+    {
+      "date": "2024-01-07",
+      "diesel generator": 28,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2024-01-14",
+      "diesel generator": 29,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2024-01-21",
+      "diesel generator": 30,
+      "automatic transfer switch": 3
+    },
+    {
+      "date": "2024-01-28",
+      "diesel generator": 26,
+      "automatic transfer switch": 3
+    },
+    {
+      "date": "2024-02-04",
+      "diesel generator": 27,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2024-02-11",
+      "diesel generator": 28,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2024-02-18",
+      "diesel generator": 32,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2024-02-25",
+      "diesel generator": 28,
+      "automatic transfer switch": 3
+    },
+    {
+      "date": "2024-03-03",
+      "diesel generator": 26,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2024-03-10",
+      "diesel generator": 26,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2024-03-17",
+      "diesel generator": 27,
+      "automatic transfer switch": 3
+    },
+    {
+      "date": "2024-03-24",
+      "diesel generator": 27,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2024-03-31",
+      "diesel generator": 26,
+      "automatic transfer switch": 3
+    },
+    {
+      "date": "2024-04-07",
+      "diesel generator": 23,
+      "automatic transfer switch": 3
+    },
+    {
+      "date": "2024-04-14",
+      "diesel generator": 25,
+      "automatic transfer switch": 3
+    },
+    {
+      "date": "2024-04-21",
+      "diesel generator": 27,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2024-04-28",
+      "diesel generator": 27,
+      "automatic transfer switch": 3
+    },
+    {
+      "date": "2024-05-05",
+      "diesel generator": 26,
+      "automatic transfer switch": 3
+    },
+    {
+      "date": "2024-05-12",
+      "diesel generator": 26,
+      "automatic transfer switch": 3
+    },
+    {
+      "date": "2024-05-19",
+      "diesel generator": 28,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2024-05-26",
+      "diesel generator": 31,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2024-06-02",
+      "diesel generator": 29,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2024-06-09",
+      "diesel generator": 29,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2024-06-16",
+      "diesel generator": 30,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2024-06-23",
+      "diesel generator": 29,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2024-06-30",
+      "diesel generator": 28,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2024-07-07",
+      "diesel generator": 36,
+      "automatic transfer switch": 5
+    },
+    {
+      "date": "2024-07-14",
+      "diesel generator": 31,
+      "automatic transfer switch": 5
+    },
+    {
+      "date": "2024-07-21",
+      "diesel generator": 30,
+      "automatic transfer switch": 5
+    },
+    {
+      "date": "2024-07-28",
+      "diesel generator": 30,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2024-08-04",
+      "diesel generator": 29,
+      "automatic transfer switch": 5
+    },
+    {
+      "date": "2024-08-11",
+      "diesel generator": 27,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2024-08-18",
+      "diesel generator": 29,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2024-08-25",
+      "diesel generator": 30,
+      "automatic transfer switch": 5
+    },
+    {
+      "date": "2024-09-01",
+      "diesel generator": 27,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2024-09-08",
+      "diesel generator": 29,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2024-09-15",
+      "diesel generator": 26,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2024-09-22",
+      "diesel generator": 30,
+      "automatic transfer switch": 5
+    },
+    {
+      "date": "2024-09-29",
+      "diesel generator": 34,
+      "automatic transfer switch": 5
+    },
+    {
+      "date": "2024-10-06",
+      "diesel generator": 35,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2024-10-13",
+      "diesel generator": 31,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2024-10-20",
+      "diesel generator": 29,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2024-10-27",
+      "diesel generator": 27,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2024-11-03",
+      "diesel generator": 27,
+      "automatic transfer switch": 5
+    },
+    {
+      "date": "2024-11-10",
+      "diesel generator": 27,
+      "automatic transfer switch": 5
+    },
+    {
+      "date": "2024-11-17",
+      "diesel generator": 28,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2024-11-24",
+      "diesel generator": 29,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2024-12-01",
+      "diesel generator": 27,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2024-12-08",
+      "diesel generator": 30,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2024-12-15",
+      "diesel generator": 28,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2024-12-22",
+      "diesel generator": 25,
+      "automatic transfer switch": 3
+    },
+    {
+      "date": "2024-12-29",
+      "diesel generator": 27,
+      "automatic transfer switch": 3
+    },
+    {
+      "date": "2025-01-05",
+      "diesel generator": 30,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2025-01-12",
+      "diesel generator": 28,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2025-01-19",
+      "diesel generator": 30,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2025-01-26",
+      "diesel generator": 34,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2025-02-02",
+      "diesel generator": 29,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2025-02-09",
+      "diesel generator": 28,
+      "automatic transfer switch": 3
+    },
+    {
+      "date": "2025-02-16",
+      "diesel generator": 29,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2025-02-23",
+      "diesel generator": 28,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2025-03-02",
+      "diesel generator": 30,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2025-03-09",
+      "diesel generator": 28,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2025-03-16",
+      "diesel generator": 28,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2025-03-23",
+      "diesel generator": 30,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2025-03-30",
+      "diesel generator": 29,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2025-04-06",
+      "diesel generator": 27,
+      "automatic transfer switch": 5
+    },
+    {
+      "date": "2025-04-13",
+      "diesel generator": 28,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2025-04-20",
+      "diesel generator": 31,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2025-04-27",
+      "diesel generator": 37,
+      "automatic transfer switch": 5
+    },
+    {
+      "date": "2025-05-04",
+      "diesel generator": 33,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2025-05-11",
+      "diesel generator": 31,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2025-05-18",
+      "diesel generator": 33,
+      "automatic transfer switch": 5
+    },
+    {
+      "date": "2025-05-25",
+      "diesel generator": 33,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2025-06-01",
+      "diesel generator": 32,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2025-06-08",
+      "diesel generator": 34,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2025-06-15",
+      "diesel generator": 32,
+      "automatic transfer switch": 5
+    },
+    {
+      "date": "2025-06-22",
+      "diesel generator": 34,
+      "automatic transfer switch": 6
+    },
+    {
+      "date": "2025-06-29",
+      "diesel generator": 33,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2025-07-06",
+      "diesel generator": 30,
+      "automatic transfer switch": 5
+    },
+    {
+      "date": "2025-07-13",
+      "diesel generator": 36,
+      "automatic transfer switch": 5
+    },
+    {
+      "date": "2025-07-20",
+      "diesel generator": 39,
+      "automatic transfer switch": 6
+    },
+    {
+      "date": "2025-07-27",
+      "diesel generator": 38,
+      "automatic transfer switch": 5
+    },
+    {
+      "date": "2025-08-03",
+      "diesel generator": 48,
+      "automatic transfer switch": 8
+    },
+    {
+      "date": "2025-08-10",
+      "diesel generator": 55,
+      "automatic transfer switch": 9
+    },
+    {
+      "date": "2025-08-17",
+      "diesel generator": 58,
+      "automatic transfer switch": 8
+    },
+    {
+      "date": "2025-08-24",
+      "diesel generator": 52,
+      "automatic transfer switch": 9
+    },
+    {
+      "date": "2025-08-31",
+      "diesel generator": 53,
+      "automatic transfer switch": 9
+    },
+    {
+      "date": "2025-09-07",
+      "diesel generator": 51,
+      "automatic transfer switch": 8
+    },
+    {
+      "date": "2025-09-14",
+      "diesel generator": 48,
+      "automatic transfer switch": 7
+    },
+    {
+      "date": "2025-09-21",
+      "diesel generator": 53,
+      "automatic transfer switch": 7
+    },
+    {
+      "date": "2025-09-28",
+      "diesel generator": 53,
+      "automatic transfer switch": 8
+    },
+    {
+      "date": "2025-10-05",
+      "diesel generator": 51,
+      "automatic transfer switch": 7
+    },
+    {
+      "date": "2025-10-12",
+      "diesel generator": 50,
+      "automatic transfer switch": 11
+    },
+    {
+      "date": "2025-10-19",
+      "diesel generator": 50,
+      "automatic transfer switch": 8
+    },
+    {
+      "date": "2025-10-26",
+      "diesel generator": 47,
+      "automatic transfer switch": 8
+    },
+    {
+      "date": "2025-11-02",
+      "diesel generator": 52,
+      "automatic transfer switch": 7
+    },
+    {
+      "date": "2025-11-09",
+      "diesel generator": 52,
+      "automatic transfer switch": 9
+    },
+    {
+      "date": "2025-11-16",
+      "diesel generator": 54,
+      "automatic transfer switch": 8
+    },
+    {
+      "date": "2025-11-23",
+      "diesel generator": 61,
+      "automatic transfer switch": 9
+    },
+    {
+      "date": "2025-11-30",
+      "diesel generator": 59,
+      "automatic transfer switch": 9
+    },
+    {
+      "date": "2025-12-07",
+      "diesel generator": 55,
+      "automatic transfer switch": 8
+    },
+    {
+      "date": "2025-12-14",
+      "diesel generator": 50,
+      "automatic transfer switch": 8
+    },
+    {
+      "date": "2025-12-21",
+      "diesel generator": 42,
+      "automatic transfer switch": 6
+    },
+    {
+      "date": "2025-12-28",
+      "diesel generator": 40,
+      "automatic transfer switch": 5
+    },
+    {
+      "date": "2026-01-04",
+      "diesel generator": 49,
+      "automatic transfer switch": 6
+    },
+    {
+      "date": "2026-01-11",
+      "diesel generator": 51,
+      "automatic transfer switch": 6
+    },
+    {
+      "date": "2026-01-18",
+      "diesel generator": 63,
+      "automatic transfer switch": 10
+    },
+    {
+      "date": "2026-01-25",
+      "diesel generator": 62,
+      "automatic transfer switch": 10
+    },
+    {
+      "date": "2026-02-01",
+      "diesel generator": 57,
+      "automatic transfer switch": 8
+    },
+    {
+      "date": "2026-02-08",
+      "diesel generator": 67,
+      "automatic transfer switch": 9
+    },
+    {
+      "date": "2026-02-15",
+      "diesel generator": 70,
+      "automatic transfer switch": 9
+    },
+    {
+      "date": "2026-02-22",
+      "diesel generator": 56,
+      "automatic transfer switch": 8
+    },
+    {
+      "date": "2026-03-01",
+      "diesel generator": 59,
+      "automatic transfer switch": 7
+    },
+    {
+      "date": "2026-03-08",
+      "diesel generator": 59,
+      "automatic transfer switch": 9
+    },
+    {
+      "date": "2026-03-15",
+      "diesel generator": 58,
+      "automatic transfer switch": 9
+    },
+    {
+      "date": "2026-03-22",
+      "diesel generator": 65,
+      "automatic transfer switch": 9
+    },
+    {
+      "date": "2026-03-29",
+      "diesel generator": 69,
+      "automatic transfer switch": 14
+    },
+    {
+      "date": "2026-04-05",
+      "diesel generator": 75,
+      "automatic transfer switch": 13
+    },
+    {
+      "date": "2026-04-12",
+      "diesel generator": 67,
+      "automatic transfer switch": 13
+    },
+    {
+      "date": "2026-04-19",
+      "diesel generator": 65,
+      "automatic transfer switch": 10
+    },
+    {
+      "date": "2026-04-26",
+      "diesel generator": 54,
+      "automatic transfer switch": 10
+    },
+    {
+      "date": "2026-05-03",
+      "diesel generator": 58,
+      "automatic transfer switch": 10
+    },
+    {
+      "date": "2026-05-10",
+      "diesel generator": 66,
+      "automatic transfer switch": 13
+    },
+    {
+      "date": "2026-05-17",
+      "diesel generator": 100,
+      "automatic transfer switch": 15
+    },
+    {
+      "date": "2026-05-24",
+      "diesel generator": 70,
+      "automatic transfer switch": 10
+    },
+    {
+      "date": "2026-05-31",
+      "diesel generator": 67,
+      "automatic transfer switch": 13
+    },
+    {
+      "date": "2026-06-07",
+      "diesel generator": 62,
+      "automatic transfer switch": 12
+    },
+    {
+      "date": "2026-06-14",
+      "diesel generator": 59,
+      "automatic transfer switch": 13
+    },
+    {
+      "date": "2026-06-21",
+      "diesel generator": 64,
+      "automatic transfer switch": 12
+    },
+    {
+      "date": "2026-06-28",
+      "diesel generator": 54,
+      "automatic transfer switch": 9
+    },
+    {
+      "date": "2026-07-05",
+      "diesel generator": 56,
+      "automatic transfer switch": 8
+    },
+    {
+      "date": "2026-07-12",
+      "diesel generator": 47,
+      "automatic transfer switch": 7
+    },
+    {
+      "date": "2026-07-19",
+      "diesel generator": 54,
+      "automatic transfer switch": 9
+    },
+    {
+      "date": "2026-07-26",
+      "diesel generator": 52,
+      "automatic transfer switch": 7
+    },
+    {
+      "date": "2026-08-02",
+      "diesel generator": 44,
+      "automatic transfer switch": 7
+    },
+    {
+      "date": "2026-08-09",
+      "diesel generator": 52,
+      "automatic transfer switch": 9
+    },
+    {
+      "date": "2026-08-16",
+      "diesel generator": 49,
+      "automatic transfer switch": 10
+    },
+    {
+      "date": "2026-08-23",
+      "diesel generator": 51,
+      "automatic transfer switch": 10
+    },
+    {
+      "date": "2026-08-30",
+      "diesel generator": 54,
+      "automatic transfer switch": 12
+    },
+    {
+      "date": "2026-09-06",
+      "diesel generator": 53,
+      "automatic transfer switch": 9
+    },
+    {
+      "date": "2026-09-13",
+      "diesel generator": 48,
+      "automatic transfer switch": 8
+    },
+    {
+      "date": "2026-09-20",
+      "diesel generator": 53,
+      "automatic transfer switch": 12
+    },
+    {
+      "date": "2026-09-27",
+      "diesel generator": 41,
+      "automatic transfer switch": 9
+    },
+    {
+      "date": "2026-10-04",
+      "diesel generator": 35,
+      "automatic transfer switch": 6
+    },
+    {
+      "date": "2026-10-11",
+      "diesel generator": 33,
+      "automatic transfer switch": 7
+    },
+    {
+      "date": "2026-10-18",
+      "diesel generator": 36,
+      "automatic transfer switch": 6
+    },
+    {
+      "date": "2026-10-25",
+      "diesel generator": 40,
+      "automatic transfer switch": 6
+    },
+    {
+      "date": "2026-11-01",
+      "diesel generator": 39,
+      "automatic transfer switch": 7
+    },
+    {
+      "date": "2026-11-08",
+      "diesel generator": 38,
+      "automatic transfer switch": 6
+    },
+    {
+      "date": "2026-11-15",
+      "diesel generator": 38,
+      "automatic transfer switch": 7
+    },
+    {
+      "date": "2026-11-22",
+      "diesel generator": 33,
+      "automatic transfer switch": 5
+    },
+    {
+      "date": "2026-11-29",
+      "diesel generator": 31,
+      "automatic transfer switch": 5
+    },
+    {
+      "date": "2026-12-06",
+      "diesel generator": 29,
+      "automatic transfer switch": 4
+    },
+    {
+      "date": "2026-12-13",
+      "diesel generator": 30,
+      "automatic transfer switch": 4
+    }
+  ]
+}
