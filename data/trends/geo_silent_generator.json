@@ -1,0 +1,206 @@
+{
+  "keyword": "silent generator",
+  "timeframe": "today 12-m",
+  "top_regions": [
+    {
+      "region": "Guyana",
+      "code": "GY",
+      "interest": 100
+    },
+    {
+      "region": "St. Helena, Ascension & Tristan da Cunha",
+      "code": "SH",
+      "interest": 67
+    },
+    {
+      "region": "Malta",
+      "code": "MT",
+      "interest": 61
+    },
+    {
+      "region": "Namibia",
+      "code": "NA",
+      "interest": 55
+    },
+    {
+      "region": "South Africa",
+      "code": "ZA",
+      "interest": 53
+    },
+    {
+      "region": "Ireland",
+      "code": "IE",
+      "interest": 38
+    },
+    {
+      "region": "Kenya",
+      "code": "KE",
+      "interest": 33
+    },
+    {
+      "region": "Zimbabwe",
+      "code": "ZW",
+      "interest": 30
+    },
+    {
+      "region": "India",
+      "code": "IN",
+      "interest": 29
+    },
+    {
+      "region": "Ethiopia",
+      "code": "ET",
+      "interest": 27
+    },
+    {
+      "region": "United Kingdom",
+      "code": "GB",
+      "interest": 26
+    },
+    {
+      "region": "United Arab Emirates",
+      "code": "AE",
+      "interest": 25
+    },
+    {
+      "region": "Philippines",
+      "code": "PH",
+      "interest": 24
+    },
+    {
+      "region": "Uganda",
+      "code": "UG",
+      "interest": 22
+    },
+    {
+      "region": "Qatar",
+      "code": "QA",
+      "interest": 21
+    },
+    {
+      "region": "Ghana",
+      "code": "GH",
+      "interest": 20
+    },
+    {
+      "region": "Kuwait",
+      "code": "KW",
+      "interest": 20
+    },
+    {
+      "region": "Australia",
+      "code": "AU",
+      "interest": 18
+    },
+    {
+      "region": "Netherlands",
+      "code": "NL",
+      "interest": 17
+    },
+    {
+      "region": "Cameroon",
+      "code": "CM",
+      "interest": 16
+    },
+    {
+      "region": "United States",
+      "code": "US",
+      "interest": 15
+    },
+    {
+      "region": "China",
+      "code": "CN",
+      "interest": 14
+    },
+    {
+      "region": "Lebanon",
+      "code": "LB",
+      "interest": 14
+    },
+    {
+      "region": "New Zealand",
+      "code": "NZ",
+      "interest": 13
+    },
+    {
+      "region": "Nigeria",
+      "code": "NG",
+      "interest": 13
+    },
+    {
+      "region": "Sri Lanka",
+      "code": "LK",
+      "interest": 12
+    },
+    {
+      "region": "Singapore",
+      "code": "SG",
+      "interest": 11
+    },
+    {
+      "region": "Malaysia",
+      "code": "MY",
+      "interest": 11
+    },
+    {
+      "region": "South Korea",
+      "code": "KR",
+      "interest": 11
+    },
+    {
+      "region": "Lithuania",
+      "code": "LT",
+      "interest": 10
+    },
+    {
+      "region": "Nepal",
+      "code": "NP",
+      "interest": 10
+    },
+    {
+      "region": "Tanzania",
+      "code": "TZ",
+      "interest": 10
+    },
+    {
+      "region": "Norway",
+      "code": "NO",
+      "interest": 9
+    },
+    {
+      "region": "Tunisia",
+      "code": "TN",
+      "interest": 8
+    },
+    {
+      "region": "Canada",
+      "code": "CA",
+      "interest": 8
+    },
+    {
+      "region": "Germany",
+      "code": "DE",
+      "interest": 7
+    },
+    {
+      "region": "Bangladesh",
+      "code": "BD",
+      "interest": 7
+    },
+    {
+      "region": "Romania",
+      "code": "RO",
+      "interest": 6
+    },
+    {
+      "region": "Iraq",
+      "code": "IQ",
+      "interest": 6
+    },
+    {
+      "region": "Indonesia",
+      "code": "ID",
+      "interest": 6
+    }
+  ]
+}
