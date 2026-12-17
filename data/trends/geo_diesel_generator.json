@@ -1,0 +1,206 @@
+{
+  "keyword": "diesel generator",
+  "timeframe": "today 12-m",
+  "top_regions": [
+    {
+      "region": "Northern Mariana Islands",
+      "code": "MP",
+      "interest": 100
+    },
+    {
+      "region": "U.S. Virgin Islands",
+      "code": "VI",
+      "interest": 53
+    },
+    {
+      "region": "Papua New Guinea",
+      "code": "PG",
+      "interest": 41
+    },
+    {
+      "region": "Guam",
+      "code": "GU",
+      "interest": 32
+    },
+    {
+      "region": "Sierra Leone",
+      "code": "SL",
+      "interest": 29
+    },
+    {
+      "region": "South Sudan",
+      "code": "SS",
+      "interest": 27
+    },
+    {
+      "region": "St. Helena, Ascension & Tristan da Cunha",
+      "code": "SH",
+      "interest": 26
+    },
+    {
+      "region": "Bahamas",
+      "code": "BS",
+      "interest": 21
+    },
+    {
+      "region": "Guyana",
+      "code": "GY",
+      "interest": 19
+    },
+    {
+      "region": "Fiji",
+      "code": "FJ",
+      "interest": 18
+    },
+    {
+      "region": "Zimbabwe",
+      "code": "ZW",
+      "interest": 18
+    },
+    {
+      "region": "Suriname",
+      "code": "SR",
+      "interest": 13
+    },
+    {
+      "region": "Liberia",
+      "code": "LR",
+      "interest": 13
+    },
+    {
+      "region": "Nigeria",
+      "code": "NG",
+      "interest": 12
+    },
+    {
+      "region": "Barbados",
+      "code": "BB",
+      "interest": 11
+    },
+    {
+      "region": "Maldives",
+      "code": "MV",
+      "interest": 11
+    },
+    {
+      "region": "Ethiopia",
+      "code": "ET",
+      "interest": 9
+    },
+    {
+      "region": "United Arab Emirates",
+      "code": "AE",
+      "interest": 9
+    },
+    {
+      "region": "Jamaica",
+      "code": "JM",
+      "interest": 9
+    },
+    {
+      "region": "South Africa",
+      "code": "ZA",
+      "interest": 9
+    },
+    {
+      "region": "Lebanon",
+      "code": "LB",
+      "interest": 9
+    },
+    {
+      "region": "Ghana",
+      "code": "GH",
+      "interest": 9
+    },
+    {
+      "region": "Ireland",
+      "code": "IE",
+      "interest": 8
+    },
+    {
+      "region": "Qatar",
+      "code": "QA",
+      "interest": 8
+    },
+    {
+      "region": "Namibia",
+      "code": "NA",
+      "interest": 8
+    },
+    {
+      "region": "Uganda",
+      "code": "UG",
+      "interest": 8
+    },
+    {
+      "region": "Botswana",
+      "code": "BW",
+      "interest": 8
+    },
+    {
+      "region": "Romania",
+      "code": "RO",
+      "interest": 8
+    },
+    {
+      "region": "United States",
+      "code": "US",
+      "interest": 8
+    },
+    {
+      "region": "China",
+      "code": "CN",
+      "interest": 8
+    },
+    {
+      "region": "Kenya",
+      "code": "KE",
+      "interest": 7
+    },
+    {
+      "region": "Trinidad & Tobago",
+      "code": "TT",
+      "interest": 7
+    },
+    {
+      "region": "New Zealand",
+      "code": "NZ",
+      "interest": 7
+    },
+    {
+      "region": "Netherlands",
+      "code": "NL",
+      "interest": 7
+    },
+    {
+      "region": "Singapore",
+      "code": "SG",
+      "interest": 7
+    },
+    {
+      "region": "Malawi",
+      "code": "MW",
+      "interest": 7
+    },
+    {
+      "region": "Australia",
+      "code": "AU",
+      "interest": 6
+    },
+    {
+      "region": "Tanzania",
+      "code": "TZ",
+      "interest": 6
+    },
+    {
+      "region": "United Kingdom",
+      "code": "GB",
+      "interest": 6
+    },
+    {
+      "region": "Mongolia",
+      "code": "MN",
+      "interest": 6
+    }
+  ]
+}
