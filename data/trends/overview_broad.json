@@ -1,0 +1,329 @@
+{
+  "keywords": [
+    "diesel generator",
+    "generator",
+    "genset"
+  ],
+  "geo": "global",
+  "timeframe": "today 12-m",
+  "series": [
+    {
+      "date": "2025-12-14 00:00:00",
+      "diesel generator": 1,
+      "generator": 81,
+      "genset": 1
+    },
+    {
+      "date": "2025-12-21 00:00:00",
+      "diesel generator": 1,
+      "generator": 73,
+      "genset": 1
+    },
+    {
+      "date": "2025-12-28 00:00:00",
+      "diesel generator": 1,
+      "generator": 74,
+      "genset": 1
+    },
+    {
+      "date": "2026-01-04 00:00:00",
+      "diesel generator": 1,
+      "generator": 76,
+      "genset": 1
+    },
+    {
+      "date": "2026-01-11 00:00:00",
+      "diesel generator": 1,
+      "generator": 79,
+      "genset": 1
+    },
+    {
+      "date": "2026-01-18 00:00:00",
+      "diesel generator": 1,
+      "generator": 100,
+      "genset": 1
+    },
+    {
+      "date": "2026-01-25 00:00:00",
+      "diesel generator": 1,
+      "generator": 91,
+      "genset": 1
+    },
+    {
+      "date": "2026-02-01 00:00:00",
+      "diesel generator": 1,
+      "generator": 82,
+      "genset": 1
+    },
+    {
+      "date": "2026-02-08 00:00:00",
+      "diesel generator": 1,
+      "generator": 85,
+      "genset": 1
+    },
+    {
+      "date": "2026-02-15 00:00:00",
+      "diesel generator": 1,
+      "generator": 91,
+      "genset": 1
+    },
+    {
+      "date": "2026-02-22 00:00:00",
+      "diesel generator": 1,
+      "generator": 87,
+      "genset": 1
+    },
+    {
+      "date": "2026-03-01 00:00:00",
+      "diesel generator": 1,
+      "generator": 88,
+      "genset": 1
+    },
+    {
+      "date": "2026-03-08 00:00:00",
+      "diesel generator": 1,
+      "generator": 94,
+      "genset": 1
+    },
+    {
+      "date": "2026-03-15 00:00:00",
+      "diesel generator": 1,
+      "generator": 89,
+      "genset": 1
+    },
+    {
+      "date": "2026-03-22 00:00:00",
+      "diesel generator": 1,
+      "generator": 93,
+      "genset": 1
+    },
+    {
+      "date": "2026-03-29 00:00:00",
+      "diesel generator": 1,
+      "generator": 98,
+      "genset": 1
+    },
+    {
+      "date": "2026-04-05 00:00:00",
+      "diesel generator": 1,
+      "generator": 92,
+      "genset": 1
+    },
+    {
+      "date": "2026-04-12 00:00:00",
+      "diesel generator": 1,
+      "generator": 94,
+      "genset": 1
+    },
+    {
+      "date": "2026-04-19 00:00:00",
+      "diesel generator": 1,
+      "generator": 89,
+      "genset": 1
+    },
+    {
+      "date": "2026-04-26 00:00:00",
+      "diesel generator": 1,
+      "generator": 95,
+      "genset": 1
+    },
+    {
+      "date": "2026-05-03 00:00:00",
+      "diesel generator": 1,
+      "generator": 92,
+      "genset": 1
+    },
+    {
+      "date": "2026-05-10 00:00:00",
+      "diesel generator": 1,
+      "generator": 98,
+      "genset": 1
+    },
+    {
+      "date": "2026-05-17 00:00:00",
+      "diesel generator": 2,
+      "generator": 90,
+      "genset": 1
+    },
+    {
+      "date": "2026-05-24 00:00:00",
+      "diesel generator": 1,
+      "generator": 90,
+      "genset": 1
+    },
+    {
+      "date": "2026-05-31 00:00:00",
+      "diesel generator": 1,
+      "generator": 91,
+      "genset": 1
+    },
+    {
+      "date": "2026-06-07 00:00:00",
+      "diesel generator": 1,
+      "generator": 90,
+      "genset": 1
+    },
+    {
+      "date": "2026-06-14 00:00:00",
+      "diesel generator": 1,
+      "generator": 94,
+      "genset": 1
+    },
+    {
+      "date": "2026-06-21 00:00:00",
+      "diesel generator": 1,
+      "generator": 93,
+      "genset": 1
+    },
+    {
+      "date": "2026-06-28 00:00:00",
+      "diesel generator": 1,
+      "generator": 82,
+      "genset": 1
+    },
+    {
+      "date": "2026-07-05 00:00:00",
+      "diesel generator": 1,
+      "generator": 85,
+      "genset": 1
+    },
+    {
+      "date": "2026-07-12 00:00:00",
+      "diesel generator": 1,
+      "generator": 78,
+      "genset": 1
+    },
+    {
+      "date": "2026-07-19 00:00:00",
+      "diesel generator": 1,
+      "generator": 81,
+      "genset": 1
+    },
+    {
+      "date": "2026-07-26 00:00:00",
+      "diesel generator": 1,
+      "generator": 84,
+      "genset": 1
+    },
+    {
+      "date": "2026-08-02 00:00:00",
+      "diesel generator": 1,
+      "generator": 75,
+      "genset": 1
+    },
+    {
+      "date": "2026-08-09 00:00:00",
+      "diesel generator": 1,
+      "generator": 76,
+      "genset": 1
+    },
+    {
+      "date": "2026-08-16 00:00:00",
+      "diesel generator": 1,
+      "generator": 78,
+      "genset": 1
+    },
+    {
+      "date": "2026-08-23 00:00:00",
+      "diesel generator": 1,
+      "generator": 76,
+      "genset": 1
+    },
+    {
+      "date": "2026-08-30 00:00:00",
+      "diesel generator": 1,
+      "generator": 86,
+      "genset": 1
+    },
+    {
+      "date": "2026-09-06 00:00:00",
+      "diesel generator": 1,
+      "generator": 86,
+      "genset": 1
+    },
+    {
+      "date": "2026-09-13 00:00:00",
+      "diesel generator": 1,
+      "generator": 90,
+      "genset": 1
+    },
+    {
+      "date": "2026-09-20 00:00:00",
+      "diesel generator": 1,
+      "generator": 99,
+      "genset": 1
+    },
+    {
+      "date": "2026-09-27 00:00:00",
+      "diesel generator": 1,
+      "generator": 75,
+      "genset": 1
+    },
+    {
+      "date": "2026-10-04 00:00:00",
+      "diesel generator": 1,
+      "generator": 71,
+      "genset": 1
+    },
+    {
+      "date": "2026-10-11 00:00:00",
+      "diesel generator": 1,
+      "generator": 69,
+      "genset": 1
+    },
+    {
+      "date": "2026-10-18 00:00:00",
+      "diesel generator": 1,
+      "generator": 66,
+      "genset": 1
+    },
+    {
+      "date": "2026-10-25 00:00:00",
+      "diesel generator": 1,
+      "generator": 69,
+      "genset": 1
+    },
+    {
+      "date": "2026-11-01 00:00:00",
+      "diesel generator": 1,
+      "generator": 70,
+      "genset": 1
+    },
+    {
+      "date": "2026-11-08 00:00:00",
+      "diesel generator": 1,
+      "generator": 70,
+      "genset": 1
+    },
+    {
+      "date": "2026-11-15 00:00:00",
+      "diesel generator": 1,
+      "generator": 73,
+      "genset": 1
+    },
+    {
+      "date": "2026-11-22 00:00:00",
+      "diesel generator": 1,
+      "generator": 65,
+      "genset": 1
+    },
+    {
+      "date": "2026-11-29 00:00:00",
+      "diesel generator": 0,
+      "generator": 65,
+      "genset": 1
+    },
+    {
+      "date": "2026-12-06 00:00:00",
+      "diesel generator": 0,
+      "generator": 61,
+      "genset": 1
+    },
+    {
+      "date": "2026-12-13 00:00:00",
+      "diesel generator": 0,
+      "generator": 58,
+      "genset": 1
+    }
+  ]
+}
