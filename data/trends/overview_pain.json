@@ -1,0 +1,329 @@
+{
+  "keywords": [
+    "wet stacking",
+    "generator sizing",
+    "automatic transfer switch"
+  ],
+  "geo": "global",
+  "timeframe": "today 12-m",
+  "series": [
+    {
+      "date": "2025-12-14 00:00:00",
+      "wet stacking": 4,
+      "generator sizing": 34,
+      "automatic transfer switch": 56
+    },
+    {
+      "date": "2025-12-21 00:00:00",
+      "wet stacking": 3,
+      "generator sizing": 21,
+      "automatic transfer switch": 41
+    },
+    {
+      "date": "2025-12-28 00:00:00",
+      "wet stacking": 0,
+      "generator sizing": 21,
+      "automatic transfer switch": 35
+    },
+    {
+      "date": "2026-01-04 00:00:00",
+      "wet stacking": 4,
+      "generator sizing": 19,
+      "automatic transfer switch": 41
+    },
+    {
+      "date": "2026-01-11 00:00:00",
+      "wet stacking": 2,
+      "generator sizing": 20,
+      "automatic transfer switch": 41
+    },
+    {
+      "date": "2026-01-18 00:00:00",
+      "wet stacking": 4,
+      "generator sizing": 54,
+      "automatic transfer switch": 64
+    },
+    {
+      "date": "2026-01-25 00:00:00",
+      "wet stacking": 5,
+      "generator sizing": 38,
+      "automatic transfer switch": 69
+    },
+    {
+      "date": "2026-02-01 00:00:00",
+      "wet stacking": 5,
+      "generator sizing": 30,
+      "automatic transfer switch": 55
+    },
+    {
+      "date": "2026-02-08 00:00:00",
+      "wet stacking": 3,
+      "generator sizing": 23,
+      "automatic transfer switch": 59
+    },
+    {
+      "date": "2026-02-15 00:00:00",
+      "wet stacking": 7,
+      "generator sizing": 26,
+      "automatic transfer switch": 58
+    },
+    {
+      "date": "2026-02-22 00:00:00",
+      "wet stacking": 7,
+      "generator sizing": 28,
+      "automatic transfer switch": 54
+    },
+    {
+      "date": "2026-03-01 00:00:00",
+      "wet stacking": 5,
+      "generator sizing": 41,
+      "automatic transfer switch": 48
+    },
+    {
+      "date": "2026-03-08 00:00:00",
+      "wet stacking": 5,
+      "generator sizing": 44,
+      "automatic transfer switch": 59
+    },
+    {
+      "date": "2026-03-15 00:00:00",
+      "wet stacking": 6,
+      "generator sizing": 42,
+      "automatic transfer switch": 60
+    },
+    {
+      "date": "2026-03-22 00:00:00",
+      "wet stacking": 10,
+      "generator sizing": 45,
+      "automatic transfer switch": 64
+    },
+    {
+      "date": "2026-03-29 00:00:00",
+      "wet stacking": 22,
+      "generator sizing": 39,
+      "automatic transfer switch": 94
+    },
+    {
+      "date": "2026-04-05 00:00:00",
+      "wet stacking": 21,
+      "generator sizing": 43,
+      "automatic transfer switch": 85
+    },
+    {
+      "date": "2026-04-12 00:00:00",
+      "wet stacking": 22,
+      "generator sizing": 41,
+      "automatic transfer switch": 89
+    },
+    {
+      "date": "2026-04-19 00:00:00",
+      "wet stacking": 20,
+      "generator sizing": 34,
+      "automatic transfer switch": 70
+    },
+    {
+      "date": "2026-04-26 00:00:00",
+      "wet stacking": 18,
+      "generator sizing": 28,
+      "automatic transfer switch": 67
+    },
+    {
+      "date": "2026-05-03 00:00:00",
+      "wet stacking": 17,
+      "generator sizing": 32,
+      "automatic transfer switch": 67
+    },
+    {
+      "date": "2026-05-10 00:00:00",
+      "wet stacking": 21,
+      "generator sizing": 39,
+      "automatic transfer switch": 87
+    },
+    {
+      "date": "2026-05-17 00:00:00",
+      "wet stacking": 23,
+      "generator sizing": 40,
+      "automatic transfer switch": 100
+    },
+    {
+      "date": "2026-05-24 00:00:00",
+      "wet stacking": 16,
+      "generator sizing": 35,
+      "automatic transfer switch": 68
+    },
+    {
+      "date": "2026-05-31 00:00:00",
+      "wet stacking": 15,
+      "generator sizing": 36,
+      "automatic transfer switch": 89
+    },
+    {
+      "date": "2026-06-07 00:00:00",
+      "wet stacking": 12,
+      "generator sizing": 38,
+      "automatic transfer switch": 79
+    },
+    {
+      "date": "2026-06-14 00:00:00",
+      "wet stacking": 12,
+      "generator sizing": 32,
+      "automatic transfer switch": 86
+    },
+    {
+      "date": "2026-06-21 00:00:00",
+      "wet stacking": 12,
+      "generator sizing": 42,
+      "automatic transfer switch": 80
+    },
+    {
+      "date": "2026-06-28 00:00:00",
+      "wet stacking": 7,
+      "generator sizing": 34,
+      "automatic transfer switch": 59
+    },
+    {
+      "date": "2026-07-05 00:00:00",
+      "wet stacking": 5,
+      "generator sizing": 33,
+      "automatic transfer switch": 57
+    },
+    {
+      "date": "2026-07-12 00:00:00",
+      "wet stacking": 4,
+      "generator sizing": 26,
+      "automatic transfer switch": 46
+    },
+    {
+      "date": "2026-07-19 00:00:00",
+      "wet stacking": 5,
+      "generator sizing": 32,
+      "automatic transfer switch": 61
+    },
+    {
+      "date": "2026-07-26 00:00:00",
+      "wet stacking": 6,
+      "generator sizing": 20,
+      "automatic transfer switch": 48
+    },
+    {
+      "date": "2026-08-02 00:00:00",
+      "wet stacking": 5,
+      "generator sizing": 21,
+      "automatic transfer switch": 49
+    },
+    {
+      "date": "2026-08-09 00:00:00",
+      "wet stacking": 5,
+      "generator sizing": 19,
+      "automatic transfer switch": 60
+    },
+    {
+      "date": "2026-08-16 00:00:00",
+      "wet stacking": 6,
+      "generator sizing": 19,
+      "automatic transfer switch": 66
+    },
+    {
+      "date": "2026-08-23 00:00:00",
+      "wet stacking": 7,
+      "generator sizing": 13,
+      "automatic transfer switch": 64
+    },
+    {
+      "date": "2026-08-30 00:00:00",
+      "wet stacking": 10,
+      "generator sizing": 20,
+      "automatic transfer switch": 78
+    },
+    {
+      "date": "2026-09-06 00:00:00",
+      "wet stacking": 13,
+      "generator sizing": 19,
+      "automatic transfer switch": 63
+    },
+    {
+      "date": "2026-09-13 00:00:00",
+      "wet stacking": 4,
+      "generator sizing": 32,
+      "automatic transfer switch": 57
+    },
+    {
+      "date": "2026-09-20 00:00:00",
+      "wet stacking": 16,
+      "generator sizing": 39,
+      "automatic transfer switch": 83
+    },
+    {
+      "date": "2026-09-27 00:00:00",
+      "wet stacking": 10,
+      "generator sizing": 23,
+      "automatic transfer switch": 64
+    },
+    {
+      "date": "2026-10-04 00:00:00",
+      "wet stacking": 3,
+      "generator sizing": 11,
+      "automatic transfer switch": 41
+    },
+    {
+      "date": "2026-10-11 00:00:00",
+      "wet stacking": 4,
+      "generator sizing": 12,
+      "automatic transfer switch": 45
+    },
+    {
+      "date": "2026-10-18 00:00:00",
+      "wet stacking": 4,
+      "generator sizing": 10,
+      "automatic transfer switch": 37
+    },
+    {
+      "date": "2026-10-25 00:00:00",
+      "wet stacking": 3,
+      "generator sizing": 10,
+      "automatic transfer switch": 42
+    },
+    {
+      "date": "2026-11-01 00:00:00",
+      "wet stacking": 3,
+      "generator sizing": 9,
+      "automatic transfer switch": 47
+    },
+    {
+      "date": "2026-11-08 00:00:00",
+      "wet stacking": 2,
+      "generator sizing": 8,
+      "automatic transfer switch": 40
+    },
+    {
+      "date": "2026-11-15 00:00:00",
+      "wet stacking": 5,
+      "generator sizing": 10,
+      "automatic transfer switch": 47
+    },
+    {
+      "date": "2026-11-22 00:00:00",
+      "wet stacking": 0,
+      "generator sizing": 10,
+      "automatic transfer switch": 34
+    },
+    {
+      "date": "2026-11-29 00:00:00",
+      "wet stacking": 1,
+      "generator sizing": 8,
+      "automatic transfer switch": 32
+    },
+    {
+      "date": "2026-12-06 00:00:00",
+      "wet stacking": 3,
+      "generator sizing": 6,
+      "automatic transfer switch": 30
+    },
+    {
+      "date": "2026-12-13 00:00:00",
+      "wet stacking": 3,
+      "generator sizing": 7,
+      "automatic transfer switch": 28
+    }
+  ]
+}
