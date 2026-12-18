@@ -18,6 +18,7 @@ import subprocess
 import sys
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 
 OWNER = "aiderpower"
@@ -75,8 +76,10 @@ for i, rel in enumerate(files, 1):
     if len(content) > 1_000_000:
         print(f"  SKIP (too large): {rel}")
         continue
+    # URL-encode the path (handles non-ASCII filenames), keeping path separators.
+    api_path = urllib.parse.quote(rel, safe="/")
     # Updating an existing file requires its blob sha; creating a new one must omit it.
-    existing = api(f"/repos/{OWNER}/{REPO}/contents/{rel}?ref={BRANCH}", "GET")
+    existing = api(f"/repos/{OWNER}/{REPO}/contents/{api_path}?ref={BRANCH}", "GET")
     payload = {
         "message": f"Update {rel}",
         "content": base64.b64encode(content).decode(),
@@ -84,7 +87,7 @@ for i, rel in enumerate(files, 1):
     }
     if isinstance(existing, dict) and existing.get("sha"):
         payload["sha"] = existing["sha"]
-    api(f"/repos/{OWNER}/{REPO}/contents/{rel}", "PUT", payload)
+    api(f"/repos/{OWNER}/{REPO}/contents/{api_path}", "PUT", payload)
     ok += 1
     if i % 10 == 0 or i == len(files):
         print(f"  uploaded {i}/{len(files)}")
