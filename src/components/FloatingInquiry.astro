@@ -82,27 +82,25 @@ import InquiryForm from './InquiryForm.astro';
     transform: translateY(-50%);
     z-index: 40;
     display: flex;
-    flex-direction: column;
+    flex-direction: row;
     align-items: center;
-    gap: 10px;
-    padding: 16px 9px;
+    gap: 8px;
+    padding: 12px 14px;
     background: var(--brand);
     color: #fff;
     border: none;
-    border-radius: 10px 0 0 10px;
+    border-radius: 999px 0 0 999px;
     box-shadow: -3px 3px 14px rgba(15, 23, 42, 0.22);
     cursor: pointer;
     font-family: inherit;
-    transition: background 0.15s ease, transform 0.15s ease;
+    transition: background 0.15s ease;
   }
   .fi-open:hover { background: var(--brand-dark); }
   .fi-open-icon { display: flex; }
   .fi-open-label {
-    writing-mode: vertical-rl;
-    text-orientation: mixed;
-    font-size: 0.8rem;
+    font-size: 0.88rem;
     font-weight: 650;
-    letter-spacing: 0.06em;
+    white-space: nowrap;
   }
 
   .fi-backdrop {
@@ -155,16 +153,16 @@ import InquiryForm from './InquiryForm.astro';
 
   @media (max-width: 640px) {
     .fi-open {
-      top: auto;
-      bottom: 22px;
-      right: 16px;
-      transform: none;
+      top: 50%;
+      bottom: auto;
+      right: 0;
+      transform: translateY(-50%);
       flex-direction: row;
       gap: 8px;
-      padding: 13px 18px;
-      border-radius: 999px;
+      padding: 12px 14px;
+      border-radius: 999px 0 0 999px;
     }
-    .fi-open-label { writing-mode: horizontal-tb; font-size: 0.9rem; }
+    .fi-open-label { font-size: 0.9rem; }
     .fi-panel { padding: 22px 18px 40px; }
   }
 </style>
