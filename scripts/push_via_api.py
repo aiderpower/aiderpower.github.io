@@ -75,11 +75,15 @@ for i, rel in enumerate(files, 1):
     if len(content) > 1_000_000:
         print(f"  SKIP (too large): {rel}")
         continue
+    # Updating an existing file requires its blob sha; creating a new one must omit it.
+    existing = api(f"/repos/{OWNER}/{REPO}/contents/{rel}?ref={BRANCH}", "GET")
     payload = {
-        "message": f"Add {rel}",
+        "message": f"Update {rel}",
         "content": base64.b64encode(content).decode(),
         "branch": BRANCH,
     }
+    if isinstance(existing, dict) and existing.get("sha"):
+        payload["sha"] = existing["sha"]
     api(f"/repos/{OWNER}/{REPO}/contents/{rel}", "PUT", payload)
     ok += 1
     if i % 10 == 0 or i == len(files):
