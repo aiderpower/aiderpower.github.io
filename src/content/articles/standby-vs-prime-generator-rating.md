@@ -65,7 +65,7 @@ Yes, for a period — but not continuously as a normal operating point. PRP's de
 
 This is why "can a prime generator run at full load" and "should it" have different answers. The machine will physically do it; the rating, the service interval and the warranty may not cover it. If your site genuinely needs constant full output, specify COP from the start rather than buying PRP and running it beyond its definition.
 
-<img src="/images/kb/105-06-generator-exhaust-system.webp" alt="Diesel generator engine and exhaust installation at an industrial project" loading="lazy" class="rounded-lg w-full my-6" />
+<img src="/images/kb/105-06-generator-exhaust-system.webp" alt="Diesel generator engine and exhaust installation at an industrial project" loading="lazy" />
 
 ## Standby Rating and the Low-Load Problem
 
