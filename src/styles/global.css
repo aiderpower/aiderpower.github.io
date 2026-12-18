@@ -126,7 +126,7 @@ a:hover { text-decoration: underline; }
 }
 .prose h3 { font-size: 1.15rem; margin: 28px 0 8px; }
 .prose p, .prose li { color: #1e293b; }
-.prose img { border-radius: var(--radius); height: auto; }
+.prose img { border-radius: var(--radius); max-width: 100%; width: 100%; height: auto; display: block; }
 .prose .answer-box {
   background: var(--bg-soft);
   border-left: 4px solid var(--brand);
