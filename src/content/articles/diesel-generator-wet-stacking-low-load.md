@@ -37,7 +37,7 @@ Field signs are fairly consistent:
 
 None of these proves wet stacking on its own. Together they justify a loaded test and an oil sample rather than another round of adjustments.
 
-<img src="/images/kb/105-06-generator-exhaust-system.webp" alt="Diesel generator exhaust system at an industrial installation" loading="lazy" class="rounded-lg w-full my-6" />
+<img src="/images/kb/105-06-generator-exhaust-system.webp" alt="Diesel generator exhaust system at an industrial installation" loading="lazy" />
 
 ## Is There a Minimum Load to Prevent It?
 
@@ -51,7 +51,7 @@ Where the load swings widely, several smaller sets can be a better match than on
 
 Parallel operation has its own requirements for synchronisation, load sharing and protection, so it should be engineered rather than assumed. Kangwo Holding's intelligent parallel systems support redundant multi-unit operation with automatic load balancing and can add or remove running units as demand changes for unattended operation.
 
-<img src="/images/kb/105-07-parallel-units.webp" alt="Two parallel diesel generator units in a power room" loading="lazy" class="rounded-lg w-full my-6" />
+<img src="/images/kb/105-07-parallel-units.webp" alt="Two parallel diesel generator units in a power room" loading="lazy" />
 
 ## Load Bank Testing an Oversized Generator
 
