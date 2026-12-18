@@ -1,6 +1,7 @@
 ---
 import '../styles/global.css';
 import { SITE } from '../site.config';
+import FloatingInquiry from '../components/FloatingInquiry.astro';
 
 interface Props {
   title?: string;
@@ -79,5 +80,7 @@ const orgSchema = {
         <p><a href="/contact/">Request a quotation or specification review</a></p>
       </div>
     </footer>
+
+    <FloatingInquiry />
   </body>
 </html>
