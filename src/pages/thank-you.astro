@@ -1,0 +1,30 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE } from '../site.config';
+---
+
+<BaseLayout
+  title="Thank You | Inquiry Received — Aider Power"
+  description="Your generator specification inquiry has been received. Aider Power will reply with a rating range and configuration notes."
+>
+  <meta name="robots" content="noindex, nofollow" slot="head" />
+  <section class="section">
+    <div class="wrap">
+      <div class="answer-box" style="border-left-color:#16a34a;max-width:680px">
+        <h1 style="font-size:clamp(1.6rem,4vw,2.2rem);line-height:1.2;margin:0 0 12px">Thank you — inquiry received.</h1>
+        <p style="margin:0;color:var(--ink-soft)">
+          Your specification has reached our engineering team. We will review the load profile, duty and application, then reply by email with a rating range and configuration notes.
+        </p>
+      </div>
+
+      <p style="margin-top:28px;max-width:680px;color:var(--ink-soft)">
+        Need to add anything? Just reply to the confirmation email, or write to
+        <a href={`mailto:${SITE.salesEmail}`}>{SITE.salesEmail}</a>.
+      </p>
+
+      <p style="margin-top:24px">
+        <a href="/articles/">← Back to the guides</a>
+      </p>
+    </div>
+  </section>
+</BaseLayout>
