@@ -20,6 +20,8 @@ export default defineConfig({
     sitemap({
       // sitemap 会按 site + base 自动生成正确 URL
       serialize: (item) => item,
+      // 感谢页是提交后落地页，无需被搜索引擎索引
+      filter: (page) => !page.includes('/thank-you'),
     }),
   ],
   build: { format: 'directory' },
