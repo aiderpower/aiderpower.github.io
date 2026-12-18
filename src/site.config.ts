@@ -36,7 +36,7 @@ export const INQUIRY = {
 
   // formsubmit.co：第一次提交后去邮箱点一次确认链接即可生效（免费，无广告）
   formsubmitEndpoint: `https://formsubmit.co/${SITE.salesEmail}`,
-  thanksPath: '/contact/?sent=1',
+  thanksPath: '/thank-you/',
 
   // 线上系统接口。切到 api 模式前必须完成 CORS 改造。
   apiEndpoint: 'https://voltgenax.com/api/inquiries',
