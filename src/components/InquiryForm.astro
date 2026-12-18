@@ -1,5 +1,5 @@
 ---
-import { INQUIRY } from '../site.config';
+import { INQUIRY, SITE } from '../site.config';
 
 interface Props {
   subject?: string;
@@ -14,6 +14,9 @@ const {
   idPrefix = 'inquiry',
 } = Astro.props;
 const isApi = INQUIRY.mode === 'api';
+// FormSubmit resolves a relative _next against formsubmit.co, not our site —
+// so it must be an absolute URL pointing back to this site's thank-you page.
+const thanksUrl = new URL(INQUIRY.thanksPath, SITE.url).href;
 const formId = `${idPrefix}-form`;
 const statusId = `${idPrefix}-form-status`;
 ---
@@ -37,7 +40,7 @@ const statusId = `${idPrefix}-form-status`;
     <input type="hidden" name="_subject" value={subject} />
     <input type="hidden" name="_captcha" value="false" />
     <input type="hidden" name="_template" value="table" />
-    <input type="hidden" name="_next" value={INQUIRY.thanksPath} />
+    <input type="hidden" name="_next" value={thanksUrl} />
     <div class="form-grid">
       <div><label for={`${idPrefix}-name`}>Name *</label><input id={`${idPrefix}-name`} name="name" required placeholder="Your name" /></div>
       <div><label for={`${idPrefix}-company`}>Company</label><input id={`${idPrefix}-company`} name="company" placeholder="Company name" /></div>
