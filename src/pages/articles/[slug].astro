@@ -83,6 +83,7 @@ const jsonLd = [articleSchema, ...(faqSchema ? [faqSchema] : [])];
       <span class="tag">{data.category}</span>
       <span>Updated {data.updatedDate?.toISOString().slice(0, 10) ?? data.publishDate.toISOString().slice(0, 10)}</span>
       <span> · By {data.author}</span>
+      <span> · <a href={`/md/${post.id}.md`} rel="alternate" type="text/markdown">Markdown source</a></span>
     </div>
     <h1 style="font-size:clamp(1.8rem,4.5vw,2.6rem);line-height:1.18;letter-spacing:-0.03em;margin:0 0 20px">
       {data.title}
